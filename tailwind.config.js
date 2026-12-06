@@ -7,29 +7,24 @@ export default {
   theme: {
     extend: {
       colors: {
-        ivory: '#f2eee6',
-        ink: '#141312',
-        bronze: '#a08052',
-        sand: '#dcd3c3',
-        grey: '#77736b',
-        'grey-light': '#a39e94',
-        'line-light': '#d9d3c7',
-        'line-dark': '#34322e',
-        brand: {
-          'velvet-veils': '#4b3038',
-          'ayurvedic-magic': '#3e4a3c',
-          'mahi-records': '#0d0d0c',
-          'bebo-studio': '#c2b299',
-          'king-international': '#2b2a28',
-          'vaanipath': '#2e3a45',
+        corporate: {
+          navy: '#0B2A4A',
+          'navy-dark': '#06192C',
+          'navy-light': '#143B66',
+          green: '#1F8A5B',
+          'green-dark': '#166E48',
+          'green-light': '#27A56E',
+          'green-subtle': '#EEF4F1',
+          slate: '#475569',
+          'slate-light': '#F8FAFC',
+          border: '#E2E8F0',
         }
       },
       fontFamily: {
-        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-        sans: ['"Instrument Sans"', 'system-ui', 'sans-serif'],
+        heading: ['"Montserrat"', 'sans-serif'],
+        sans: ['"Inter"', 'sans-serif'],
       }
     },
   },
   plugins: [],
 }
-
