@@ -47,18 +47,18 @@ export default function WhyUsPage({ onNavigate }: { onNavigate: (page: string) =
   return (
     <div className="bg-[var(--white,white)] content-stretch flex flex-col items-start relative size-full" data-node-id="73:694" data-name="Why Us">
       
-      <div className="content-stretch flex flex-col gap-[18px] items-start overflow-clip px-[120px] py-[88px] relative shrink-0 w-full" data-node-id="73:645" style={{ backgroundImage: "linear-gradient(162.7185020318134deg, rgb(8, 31, 56) 0%, rgb(18, 7, 45) 71.429%)" }} data-name="Page banner">
+      <div className="content-stretch flex flex-col gap-[14px] lg:gap-[18px] items-start overflow-clip px-5 sm:px-8 md:px-12 lg:px-[120px] py-12 lg:py-[88px] relative shrink-0 w-full" data-node-id="73:645" style={{ backgroundImage: "linear-gradient(162.7185020318134deg, rgb(8, 31, 56) 0%, rgb(18, 7, 45) 71.429%)" }} data-name="Page banner">
         <WorldMapOverlay />
-        <p className="[word-break:break-word] font-['Poppins:SemiBold'] leading-[1.12] not-italic relative shrink-0 text-[56px] text-[color:var(--white,white)] tracking-[-0.56px] w-[760px]" data-node-id="73:651">
+        <p className="[word-break:break-word] font-['Poppins:SemiBold'] leading-[1.12] not-italic relative shrink-0 text-[36px] sm:text-[46px] lg:text-[56px] text-[color:var(--white,white)] tracking-[-0.56px] w-full max-w-[760px]" data-node-id="73:651">
           Why Work With Us
         </p>
-        <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[1.6] not-italic relative shrink-0 text-[18px] text-[color:var(--tint-2,#EDE9FE)] w-[680px]" data-node-id="73:652">
+        <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[1.6] not-italic relative shrink-0 text-[16px] lg:text-[18px] text-[color:var(--tint-2,#EDE9FE)] w-full max-w-[680px]" data-node-id="73:652">
           Registered company, genuine imported brand and direct contact.
         </p>
       </div>
-      <div className="bg-[var(--tint,#F5F2FA)] content-stretch flex flex-col items-start overflow-clip px-[120px] py-[104px] relative shrink-0 w-full" data-node-id="60:311" data-name="Why Us preview">
-        <div className="content-stretch flex gap-[20px] h-[540px] items-start overflow-clip relative shrink-0 w-full" data-node-id="60:319" data-name="Bento">
-          <div className="content-stretch flex flex-col h-full items-start justify-between overflow-clip p-[36px] relative rounded-[26px] shadow-[0px_10px_30px_0px_rgba(26,8,54,0.1)] shrink-0 w-[440px]" data-node-id="60:320" style={{ backgroundImage: "linear-gradient(129.17365797044422deg, rgb(18, 7, 45) 7.0711%, rgb(47, 10, 90) 77.782%)" }} data-name="Why / Registered">
+      <div className="bg-[var(--tint,#F5F2FA)] content-stretch flex flex-col items-start overflow-clip px-5 sm:px-8 md:px-12 lg:px-[120px] py-14 lg:py-[104px] relative shrink-0 w-full" data-node-id="60:311" data-name="Why Us preview">
+        <div className="content-stretch flex flex-col lg:flex-row gap-[20px] h-auto lg:h-[540px] items-start overflow-clip relative shrink-0 w-full" data-node-id="60:319" data-name="Bento">
+          <div className="content-stretch flex flex-col h-auto lg:h-full items-start justify-between gap-8 lg:gap-0 overflow-clip p-7 lg:p-[36px] relative rounded-[26px] shadow-[0px_10px_30px_0px_rgba(26,8,54,0.1)] shrink-0 w-full lg:w-[440px]" data-node-id="60:320" style={{ backgroundImage: "linear-gradient(129.17365797044422deg, rgb(18, 7, 45) 7.0711%, rgb(47, 10, 90) 77.782%)" }} data-name="Why / Registered">
             <div className="bg-[rgba(255,255,255,0.14)] content-stretch flex flex-col items-center justify-center overflow-clip relative rounded-[14px] shrink-0 size-[56px]" data-node-id="60:323" data-name="Icon tile">
               <div className="relative shrink-0 size-[24px]" data-node-id="60:324" data-name="icon">
                 <svg className="w-full h-full text-purple-200" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
@@ -78,8 +78,8 @@ export default function WhyUsPage({ onNavigate }: { onNavigate: (page: string) =
               </div>
             </div>
           </div>
-          <div className="content-stretch flex flex-[1_0_0] flex-col gap-[20px] h-full items-start min-w-px overflow-clip relative" data-node-id="60:332" data-name="Why / Cards">
-            <div className="content-stretch flex flex-[1_0_0] gap-[20px] items-start min-h-px overflow-clip relative w-full" data-node-id="60:333" data-name="Frame">
+          <div className="content-stretch flex flex-[1_0_0] flex-col gap-[20px] h-full items-start min-w-px overflow-clip relative w-full" data-node-id="60:332" data-name="Why / Cards">
+            <div className="content-stretch flex flex-col sm:flex-row flex-[1_0_0] gap-[20px] items-start min-h-px overflow-clip relative w-full" data-node-id="60:333" data-name="Frame">
               <div className="bg-[var(--white,white)] border border-[var(--line,#E2D9F3)] border-solid content-stretch flex flex-[1_0_0] flex-col gap-[14px] h-full items-start min-w-px overflow-clip p-[28px] relative rounded-[22px] bg-gradient-to-b from-white to-[#FAF8FF] shadow-[0_12px_30px_-8px_rgba(47,10,90,0.12),0_4px_12px_-4px_rgba(109,40,217,0.06)] hover:-translate-y-1 hover:shadow-[0_22px_42px_-10px_rgba(47,10,90,0.2)] transition-all duration-300" data-node-id="60:334" data-name="Why / Genuine imported brand">
                 <div className="bg-[var(--tint,#F5F2FA)] content-stretch flex flex-col items-center justify-center overflow-clip relative rounded-[14px] shrink-0 size-[48px]" data-node-id="60:335" data-name="Icon tile">
                   <div className="relative shrink-0 size-[24px]" data-node-id="60:336" data-name="icon">
@@ -107,7 +107,7 @@ export default function WhyUsPage({ onNavigate }: { onNavigate: (page: string) =
                 </p>
               </div>
             </div>
-            <div className="content-stretch flex flex-[1_0_0] gap-[20px] items-start min-h-px overflow-clip relative w-full" data-node-id="60:348" data-name="Frame">
+            <div className="content-stretch flex flex-col sm:flex-row flex-[1_0_0] gap-[20px] items-start min-h-px overflow-clip relative w-full" data-node-id="60:348" data-name="Frame">
               <div className="bg-[var(--white,white)] border border-[var(--line,#E2D9F3)] border-solid content-stretch flex flex-[1_0_0] flex-col gap-[14px] h-full items-start min-w-px overflow-clip p-[28px] relative rounded-[22px] bg-gradient-to-b from-white to-[#FAF8FF] shadow-[0_12px_30px_-8px_rgba(47,10,90,0.12),0_4px_12px_-4px_rgba(109,40,217,0.06)] hover:-translate-y-1 hover:shadow-[0_22px_42px_-10px_rgba(47,10,90,0.2)] transition-all duration-300" data-node-id="60:349" data-name="Why / Responsible growth">
                 <div className="bg-[var(--tint,#F5F2FA)] content-stretch flex flex-col items-center justify-center overflow-clip relative rounded-[14px] shrink-0 size-[48px]" data-node-id="60:350" data-name="Icon tile">
                   <div className="relative shrink-0 size-[24px]" data-node-id="60:351" data-name="icon">
@@ -138,24 +138,24 @@ export default function WhyUsPage({ onNavigate }: { onNavigate: (page: string) =
           </div>
         </div>
       </div>
-      <div className="bg-[var(--tint,#F5F2FA)] content-stretch flex flex-col gap-[36px] items-start overflow-clip px-[120px] py-[104px] relative shrink-0 w-full" data-node-id="60:364" data-name="International Partners">
-        <div className="[word-break:break-word] content-stretch flex flex-col gap-[12px] items-start not-italic overflow-clip relative shrink-0" data-node-id="60:365" data-name="Section heading">
-          <p className="font-['Poppins:SemiBold'] leading-[1.12] relative shrink-0 text-[42px] text-[color:var(--navy,#1A0836)] tracking-[-0.336px] whitespace-nowrap" data-node-id="60:366">
+      <div className="bg-[var(--tint,#F5F2FA)] content-stretch flex flex-col gap-[32px] lg:gap-[36px] items-start overflow-clip px-5 sm:px-8 md:px-12 lg:px-[120px] py-14 lg:py-[104px] relative shrink-0 w-full" data-node-id="60:364" data-name="International Partners">
+        <div className="[word-break:break-word] content-stretch flex flex-col gap-[12px] items-start not-italic overflow-clip relative shrink-0 w-full" data-node-id="60:365" data-name="Section heading">
+          <p className="font-['Poppins:SemiBold'] leading-[1.12] relative shrink-0 text-[30px] lg:text-[42px] text-[color:var(--navy,#1A0836)] tracking-[-0.336px]" data-node-id="60:366">
             Our International Partners
           </p>
-          <p className="font-['Inter:Regular'] font-normal leading-[1.6] relative shrink-0 text-[17px] text-[color:var(--text,#4A4358)] w-[620px]" data-node-id="60:367">
+          <p className="font-['Inter:Regular'] font-normal leading-[1.6] relative shrink-0 text-[15px] lg:text-[17px] text-[color:var(--text,#4A4358)] w-full max-w-[620px]" data-node-id="60:367">
             We work with overseas companies to bring genuine global products and services to India.
           </p>
         </div>
-        <div className="content-stretch flex gap-[24px] items-start overflow-clip relative shrink-0 w-full" data-node-id="60:368" data-name="Partner cards">
-          <div className="bg-[var(--white,white)] border border-[var(--line,#E2D9F3)] border-solid content-stretch flex flex-[1_0_0] gap-[22px] items-start min-w-px overflow-clip p-[30px] relative rounded-[22px] self-stretch" data-node-id="60:369" data-name="Partner / Kings International">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-[24px] overflow-clip relative shrink-0 w-full" data-node-id="60:368" data-name="Partner cards">
+          <div className="bg-[var(--white,white)] border border-[var(--line,#E2D9F3)] border-solid content-stretch flex flex-col sm:flex-row gap-4 sm:gap-[22px] items-start overflow-clip p-6 sm:p-[30px] relative rounded-[22px] self-stretch" data-node-id="60:369" data-name="Partner / Kings International">
             <div className="bg-[var(--white,white)] border border-[var(--line,#E2D9F3)] border-solid content-stretch flex flex-col items-center justify-center overflow-clip relative rounded-[16px] shrink-0 size-[72px]" data-node-id="60:370" data-name="Logo (placeholder)">
               <p className="[word-break:break-word] font-['Inter:Medium'] font-medium leading-[normal] not-italic relative shrink-0 text-[12px] text-[color:var(--muted,#7B728E)] whitespace-nowrap" data-node-id="60:371">
                 Logo
               </p>
             </div>
             <div className="content-stretch flex flex-[1_0_0] flex-col gap-[8px] items-start min-w-px overflow-clip relative" data-node-id="60:372" data-name="Frame">
-              <div className="[word-break:break-word] content-stretch flex gap-[12px] items-center leading-[normal] not-italic overflow-clip relative shrink-0 whitespace-nowrap" data-node-id="60:373" data-name="Frame">
+              <div className="[word-break:break-word] content-stretch flex flex-wrap gap-x-[12px] gap-y-1 items-center leading-[normal] not-italic overflow-clip relative shrink-0" data-node-id="60:373" data-name="Frame">
                 <p className="font-['Poppins:SemiBold'] relative shrink-0 text-[22px] text-[color:var(--navy,#1A0836)]" data-node-id="60:374">
                   Kings International
                 </p>
@@ -173,7 +173,7 @@ export default function WhyUsPage({ onNavigate }: { onNavigate: (page: string) =
               </div>
             </div>
           </div>
-          <div className="bg-[var(--white,white)] border border-[var(--line,#E2D9F3)] border-dashed content-stretch flex flex-[1_0_0] gap-[22px] items-start min-w-px overflow-clip p-[30px] relative rounded-[22px] self-stretch" data-node-id="60:379" data-name="Partner / Work Supply">
+          <div className="bg-[var(--white,white)] border border-[var(--line,#E2D9F3)] border-dashed content-stretch flex flex-col sm:flex-row gap-4 sm:gap-[22px] items-start overflow-clip p-6 sm:p-[30px] relative rounded-[22px] self-stretch" data-node-id="60:379" data-name="Partner / Work Supply">
             <div className="bg-[var(--tint,#F5F2FA)] border border-[var(--line,#E2D9F3)] border-solid content-stretch flex flex-col items-center justify-center overflow-clip relative rounded-[16px] shrink-0 size-[72px]" data-node-id="60:380" data-name="Logo (placeholder)">
               <p className="[word-break:break-word] font-['Inter:Medium'] font-medium leading-[normal] not-italic relative shrink-0 text-[12px] text-[color:var(--muted,#7B728E)] whitespace-nowrap" data-node-id="60:381">
                 Logo

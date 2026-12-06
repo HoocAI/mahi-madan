@@ -60,19 +60,19 @@ export default function AboutPage({ onNavigate }: { onNavigate: (page: string) =
   return (
     <div className="bg-[var(--white,white)] content-stretch flex flex-col items-start relative size-full" data-node-id="73:418" data-name="About">
       
-      <div className="content-stretch flex flex-col gap-[18px] items-start overflow-clip px-[120px] py-[88px] relative shrink-0 w-full" data-node-id="73:369" style={{ backgroundImage: "linear-gradient(162.7185020318134deg, rgb(8, 31, 56) 0%, rgb(18, 7, 45) 71.429%)" }} data-name="Page banner">
+      <div className="content-stretch flex flex-col gap-[14px] lg:gap-[18px] items-start overflow-clip px-5 sm:px-8 md:px-12 lg:px-[120px] py-12 lg:py-[88px] relative shrink-0 w-full" data-node-id="73:369" style={{ backgroundImage: "linear-gradient(162.7185020318134deg, rgb(8, 31, 56) 0%, rgb(18, 7, 45) 71.429%)" }} data-name="Page banner">
         <WorldMapOverlay />
-        <p className="[word-break:break-word] font-['Poppins:SemiBold'] leading-[1.12] not-italic relative shrink-0 text-[56px] text-[color:var(--white,white)] tracking-[-0.56px] w-[760px]" data-node-id="73:375">
+        <p className="[word-break:break-word] font-['Poppins:SemiBold'] leading-[1.12] not-italic relative shrink-0 text-[36px] sm:text-[46px] lg:text-[56px] text-[color:var(--white,white)] tracking-[-0.56px] w-full max-w-[760px]" data-node-id="73:375">
           About Us
         </p>
-        <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[1.6] not-italic relative shrink-0 text-[18px] text-[color:var(--tint-2,#EDE9FE)] w-[680px]" data-node-id="73:376">
+        <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[1.6] not-italic relative shrink-0 text-[16px] lg:text-[18px] text-[color:var(--tint-2,#EDE9FE)] w-full max-w-[680px]" data-node-id="73:376">
           Who we are, where we are based and the people behind the company.
         </p>
       </div>
-      <div className="bg-[var(--white,white)] content-stretch flex flex-col items-start overflow-clip px-[120px] py-[104px] relative shrink-0 w-full" data-node-id="68:2" data-name="About">
-        <div className="content-stretch flex gap-[64px] items-start overflow-clip relative shrink-0 w-full" data-node-id="68:3" data-name="About / Content">
-          <div className="content-stretch flex flex-col gap-[20px] items-start overflow-clip relative shrink-0 w-[600px]" data-node-id="68:4" data-name="About / Text">
-            <p className="[word-break:break-word] font-['Poppins:SemiBold'] leading-[1.12] not-italic relative shrink-0 text-[42px] text-[color:var(--navy,#1A0836)] tracking-[-0.336px] w-full" data-node-id="68:5">
+      <div className="bg-[var(--white,white)] content-stretch flex flex-col items-start overflow-clip px-5 sm:px-8 md:px-12 lg:px-[120px] py-14 lg:py-[104px] relative shrink-0 w-full" data-node-id="68:2" data-name="About">
+        <div className="content-stretch flex flex-col lg:flex-row gap-10 lg:gap-[64px] items-start overflow-clip relative shrink-0 w-full" data-node-id="68:3" data-name="About / Content">
+          <div className="content-stretch flex flex-col gap-[20px] items-start overflow-clip relative shrink-0 w-full lg:w-[600px]" data-node-id="68:4" data-name="About / Text">
+            <p className="[word-break:break-word] font-['Poppins:SemiBold'] leading-[1.12] not-italic relative shrink-0 text-[30px] lg:text-[42px] text-[color:var(--navy,#1A0836)] tracking-[-0.336px] w-full" data-node-id="68:5">
               About the Company
             </p>
             <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[1.65] not-italic relative shrink-0 text-[17px] text-[color:var(--text,#4A4358)] w-full" data-node-id="68:6">
@@ -95,18 +95,18 @@ export default function AboutPage({ onNavigate }: { onNavigate: (page: string) =
                   HM
                 </p>
               </div>
-              <div className="[word-break:break-word] content-stretch flex flex-col gap-[4px] items-start leading-[normal] not-italic overflow-clip relative shrink-0 whitespace-nowrap" data-node-id="68:41" data-name="Director text">
+              <div className="[word-break:break-word] content-stretch flex flex-col gap-[4px] items-start leading-[normal] not-italic overflow-clip relative" data-node-id="68:41" data-name="Director text">
                 <p className="font-['Inter:Semi_Bold'] font-semibold relative shrink-0 text-[12px] text-[color:var(--green-light,#C084FC)] tracking-[0.96px]" data-node-id="68:42">
                   DIRECTOR
                 </p>
-                <p className="font-['Poppins:SemiBold'] relative shrink-0 text-[22px] text-[color:var(--white,white)]" data-node-id="68:43">
+                <p className="font-['Poppins:SemiBold'] relative shrink-0 text-[19px] sm:text-[22px] text-[color:var(--white,white)]" data-node-id="68:43">
                   Harneet Singh Madan
                 </p>
               </div>
             </div>
           </div>
-          <div className="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px overflow-clip relative" data-node-id="68:11" data-name="About / Cards">
-            <div className="bg-[var(--white,white)] border border-[var(--line,#E2D9F3)] border-solid content-stretch flex flex-col gap-[8px] items-start overflow-clip pb-[18px] pt-[32px] px-[32px] relative rounded-[22px] bg-gradient-to-b from-white to-[#FAF8FF] shadow-[0_12px_30px_-8px_rgba(47,10,90,0.12),0_4px_12px_-4px_rgba(109,40,217,0.06)] hover:-translate-y-1 hover:shadow-[0_22px_42px_-10px_rgba(47,10,90,0.2)] transition-all duration-300 shrink-0 w-full" data-node-id="68:12" data-name="Company details card">
+          <div className="content-stretch flex flex-[1_0_0] flex-col items-start min-w-px overflow-clip relative w-full" data-node-id="68:11" data-name="About / Cards">
+            <div className="bg-[var(--white,white)] border border-[var(--line,#E2D9F3)] border-solid content-stretch flex flex-col gap-[8px] items-start overflow-clip pb-[18px] pt-6 px-5 sm:pt-[32px] sm:px-[32px] relative rounded-[22px] bg-gradient-to-b from-white to-[#FAF8FF] shadow-[0_12px_30px_-8px_rgba(47,10,90,0.12),0_4px_12px_-4px_rgba(109,40,217,0.06)] hover:-translate-y-1 hover:shadow-[0_22px_42px_-10px_rgba(47,10,90,0.2)] transition-all duration-300 shrink-0 w-full" data-node-id="68:12" data-name="Company details card">
               <div className="content-stretch flex gap-[14px] items-center overflow-clip relative shrink-0 w-full" data-node-id="68:13" data-name="Card header">
                 <div className="bg-[var(--tint-2,#EDE9FE)] content-stretch flex flex-col items-center justify-center overflow-clip relative rounded-[12px] shrink-0 size-[44px]" data-node-id="68:14" data-name="Icon tile">
                   <div className="relative shrink-0 size-[22px]" data-node-id="68:15" data-name="icon/building">

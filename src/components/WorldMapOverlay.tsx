@@ -82,7 +82,7 @@ export const WorldMapOverlay: React.FC = () => {
         WebkitMaskImage: "linear-gradient(to right, transparent 0%, black 24%, black 100%)",
       }}
     >
-      <div className="absolute -right-[3%] top-1/2 -translate-y-1/2 w-[92%] md:w-[70%] lg:w-[58%] min-w-[680px] opacity-85">
+      <div className="absolute -right-[3%] top-1/2 -translate-y-1/2 w-[130%] sm:w-[92%] md:w-[70%] lg:w-[58%] lg:min-w-[680px] opacity-85">
         <svg
           viewBox="0 0 1200 650"
           width="100%"

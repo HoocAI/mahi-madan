@@ -53,10 +53,10 @@ function NutritionRow({ className = "", nutrient = "Nutrient", per100Ml = "0 g",
       <p className="flex-1 font-['Inter:Medium'] font-medium text-[color:var(--navy,#1A0836)]">
         {nutrient}
       </p>
-      <p className="w-[120px] text-right font-['Inter:Regular'] text-[color:var(--text,#4A4358)]">
+      <p className="w-[90px] sm:w-[120px] text-right font-['Inter:Regular'] text-[color:var(--text,#4A4358)]">
         {per100Ml}
       </p>
-      <p className="w-[100px] text-right font-['Inter:Medium'] font-medium text-[color:var(--green,#6D28D9)]">
+      <p className="w-[70px] sm:w-[100px] text-right font-['Inter:Medium'] font-medium text-[color:var(--green,#6D28D9)]">
         {reference}
       </p>
     </div>
@@ -86,18 +86,18 @@ export default function XtrakickPage({ onNavigate }: { onNavigate: (page: string
   return (
     <div className="bg-[var(--white,white)] content-stretch flex flex-col items-start relative size-full" data-node-id="73:556" data-name="Xtrakick">
       
-      <div className="content-stretch flex flex-col gap-[18px] items-start overflow-clip px-[120px] py-[88px] relative shrink-0 w-full" data-node-id="73:507" style={{ backgroundImage: "linear-gradient(161.32665168276628deg, rgb(8, 31, 56) 0%, rgb(18, 7, 45) 71.429%)" }} data-name="Page banner">
+      <div className="content-stretch flex flex-col gap-[14px] lg:gap-[18px] items-start overflow-clip px-5 sm:px-8 md:px-12 lg:px-[120px] py-12 lg:py-[88px] relative shrink-0 w-full" data-node-id="73:507" style={{ backgroundImage: "linear-gradient(161.32665168276628deg, rgb(8, 31, 56) 0%, rgb(18, 7, 45) 71.429%)" }} data-name="Page banner">
         <WorldMapOverlay />
-        <p className="[word-break:break-word] font-['Poppins:SemiBold'] leading-[1.12] not-italic relative shrink-0 text-[56px] text-[color:var(--white,white)] tracking-[-0.56px] w-[760px]" data-node-id="73:513">
+        <p className="[word-break:break-word] font-['Poppins:SemiBold'] leading-[1.12] not-italic relative shrink-0 text-[36px] sm:text-[46px] lg:text-[56px] text-[color:var(--white,white)] tracking-[-0.56px] w-full max-w-[760px]" data-node-id="73:513">
           Xtrakick Energy Drink
         </p>
-        <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[1.6] not-italic relative shrink-0 text-[18px] text-[color:var(--tint-2,#EDE9FE)] w-[680px]" data-node-id="73:514">
+        <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[1.6] not-italic relative shrink-0 text-[16px] lg:text-[18px] text-[color:var(--tint-2,#EDE9FE)] w-full max-w-[680px]" data-node-id="73:514">
           Imported from Kings International, Portugal. Distributed in India by Mahi Madan India.
         </p>
       </div>
-      <div className="bg-[var(--white,white)] content-stretch flex flex-col gap-[48px] items-start overflow-clip px-[120px] py-[104px] relative shrink-0 w-full" data-node-id="68:44" data-name="Xtrakick Product Facts">
-        <div className="content-stretch flex gap-[24px] items-start py-2 relative shrink-0 w-full" data-node-id="68:48" data-name="Product / Row 1">
-          <div className="bg-gradient-to-br from-[#07051B] via-[#12072D] to-[#2F0A5A] border border-purple-500/30 content-stretch flex flex-col gap-[16px] items-center justify-center overflow-clip p-[32px] relative rounded-[22px] self-stretch shrink-0 w-[360px] shadow-xl" data-node-id="68:49" data-name="Product image">
+      <div className="bg-[var(--white,white)] content-stretch flex flex-col gap-[32px] lg:gap-[48px] items-start overflow-clip px-5 sm:px-8 md:px-12 lg:px-[120px] py-14 lg:py-[104px] relative shrink-0 w-full" data-node-id="68:44" data-name="Xtrakick Product Facts">
+        <div className="content-stretch flex flex-col lg:flex-row gap-[24px] items-start py-2 relative shrink-0 w-full" data-node-id="68:48" data-name="Product / Row 1">
+          <div className="bg-gradient-to-br from-[#07051B] via-[#12072D] to-[#2F0A5A] border border-purple-500/30 content-stretch flex flex-col gap-[16px] items-center justify-center overflow-clip p-6 sm:p-[32px] relative rounded-[22px] self-stretch shrink-0 w-full lg:w-[360px] shadow-xl" data-node-id="68:49" data-name="Product image">
             <div className="relative flex items-center justify-center py-4">
               <div className="absolute w-44 h-44 bg-purple-500/30 rounded-full blur-2xl" />
               <img src="/assets/logos/xtrakick-can.png" alt="Xtrakick Energy Drink 250 ml Can" className="relative z-10 h-[290px] w-auto object-contain drop-shadow-[0_18px_32px_rgba(0,0,0,0.5)]" />
@@ -108,7 +108,7 @@ export default function XtrakickPage({ onNavigate }: { onNavigate: (page: string
               </p>
             </div>
           </div>
-          <div className="bg-[var(--white,white)] border border-[var(--line,#E2D9F3)] border-solid content-stretch flex flex-[1_0_0] flex-col gap-[8px] items-start min-w-px overflow-clip pb-[18px] pt-[32px] px-[32px] relative rounded-[22px] bg-gradient-to-b from-white to-[#FAF8FF] shadow-[0_12px_30px_-8px_rgba(47,10,90,0.12),0_4px_12px_-4px_rgba(109,40,217,0.06)] hover:-translate-y-1 hover:shadow-[0_22px_42px_-10px_rgba(47,10,90,0.2)] transition-all duration-300" data-node-id="68:57" data-name="Product facts card">
+          <div className="bg-[var(--white,white)] border border-[var(--line,#E2D9F3)] border-solid content-stretch flex flex-[1_0_0] flex-col gap-[8px] items-start min-w-px overflow-clip pb-[18px] pt-6 px-5 sm:pt-[32px] sm:px-[32px] relative rounded-[22px] w-full bg-gradient-to-b from-white to-[#FAF8FF] shadow-[0_12px_30px_-8px_rgba(47,10,90,0.12),0_4px_12px_-4px_rgba(109,40,217,0.06)] hover:-translate-y-1 hover:shadow-[0_22px_42px_-10px_rgba(47,10,90,0.2)] transition-all duration-300" data-node-id="68:57" data-name="Product facts card">
             <div className="content-stretch flex gap-[14px] items-center overflow-clip relative shrink-0 w-full" data-node-id="68:58" data-name="Card header">
               <div className="bg-[var(--tint-2,#EDE9FE)] content-stretch flex flex-col items-center justify-center overflow-clip relative rounded-[12px] shrink-0 size-[44px]" data-node-id="68:59" data-name="Icon tile">
                 <div className="relative shrink-0 size-[22px]" data-node-id="68:60" data-name="icon/box">
@@ -127,8 +127,8 @@ export default function XtrakickPage({ onNavigate }: { onNavigate: (page: string
             <SpecRow className="[word-break:break-word] border-[var(--line,#E2D9F3)] border-b border-solid content-stretch flex font-['Inter:Medium'] font-medium gap-[24px] items-start leading-[1.5] not-italic py-[14px] relative shrink-0 w-full" label="Barcode" value="5940763738008" />
           </div>
         </div>
-        <div className="content-stretch flex gap-[24px] items-start py-2 relative shrink-0 w-full" data-node-id="68:83" data-name="Product / Row 2">
-          <div className="bg-[var(--white,white)] border border-[var(--line,#E2D9F3)] border-solid content-stretch flex flex-col gap-[4px] items-start overflow-clip pb-[20px] pt-[32px] px-[32px] relative rounded-[22px] bg-gradient-to-b from-white to-[#FAF8FF] shadow-[0_12px_30px_-8px_rgba(47,10,90,0.12),0_4px_12px_-4px_rgba(109,40,217,0.06)] hover:-translate-y-1 hover:shadow-[0_22px_42px_-10px_rgba(47,10,90,0.2)] transition-all duration-300 shrink-0 w-[588px]" data-node-id="68:84" data-name="Nutrition card">
+        <div className="content-stretch flex flex-col lg:flex-row gap-[24px] items-start py-2 relative shrink-0 w-full" data-node-id="68:83" data-name="Product / Row 2">
+          <div className="bg-[var(--white,white)] border border-[var(--line,#E2D9F3)] border-solid content-stretch flex flex-col gap-[4px] items-start overflow-clip pb-[20px] pt-6 px-5 sm:pt-[32px] sm:px-[32px] relative rounded-[22px] bg-gradient-to-b from-white to-[#FAF8FF] shadow-[0_12px_30px_-8px_rgba(47,10,90,0.12),0_4px_12px_-4px_rgba(109,40,217,0.06)] hover:-translate-y-1 hover:shadow-[0_22px_42px_-10px_rgba(47,10,90,0.2)] transition-all duration-300 shrink-0 w-full lg:w-[588px]" data-node-id="68:84" data-name="Nutrition card">
             <div className="content-stretch flex gap-[14px] items-center overflow-clip relative shrink-0 w-full" data-node-id="68:85" data-name="Card header">
               <div className="bg-[var(--tint-2,#EDE9FE)] content-stretch flex flex-col items-center justify-center overflow-clip relative rounded-[12px] shrink-0 size-[44px]" data-node-id="68:86" data-name="Icon tile">
                 <div className="relative shrink-0 size-[22px]" data-node-id="68:87" data-name="icon/flask">
@@ -143,10 +143,10 @@ export default function XtrakickPage({ onNavigate }: { onNavigate: (page: string
               <p className="flex-[1_0_0] min-w-px relative tracking-[0.72px]" data-node-id="68:93">
                 NUTRIENT
               </p>
-              <p className="relative shrink-0 text-right tracking-[0.72px] w-[120px]" data-node-id="68:94">
+              <p className="relative shrink-0 text-right tracking-[0.72px] w-[90px] sm:w-[120px]" data-node-id="68:94">
                 PER 100 ML
               </p>
-              <p className="relative shrink-0 text-right tracking-[0.48px] w-[100px]" data-node-id="68:95">
+              <p className="relative shrink-0 text-right tracking-[0.48px] w-[70px] sm:w-[100px]" data-node-id="68:95">
                 % REFERENCE
               </p>
             </div>
@@ -160,8 +160,8 @@ export default function XtrakickPage({ onNavigate }: { onNavigate: (page: string
             <NutritionRow className="[word-break:break-word] border-[var(--line,#E2D9F3)] border-b border-solid content-stretch flex gap-[16px] items-center leading-[normal] not-italic py-[12px] relative shrink-0 text-[15px] w-full" nutrient="Vitamin B6" per100Ml="1.4 mg" reference="100%" />
             <NutritionRow className="[word-break:break-word] border-[var(--line,#E2D9F3)] border-b border-solid content-stretch flex gap-[16px] items-center leading-[normal] not-italic py-[12px] relative shrink-0 text-[15px] w-full" nutrient="Vitamin B12" per100Ml="0.5 mcg" reference="20%" />
           </div>
-          <div className="content-stretch flex flex-[1_0_0] flex-col gap-[24px] items-start min-w-px overflow-clip relative self-stretch" data-node-id="68:132" data-name="Ingredients and notice">
-            <div className="bg-[var(--white,white)] border border-[var(--line,#E2D9F3)] border-solid content-stretch flex flex-[1_0_0] flex-col items-start justify-between min-h-px overflow-clip p-[32px] relative rounded-[22px] bg-gradient-to-b from-white to-[#FAF8FF] shadow-[0_12px_30px_-8px_rgba(47,10,90,0.12),0_4px_12px_-4px_rgba(109,40,217,0.06)] hover:-translate-y-1 hover:shadow-[0_22px_42px_-10px_rgba(47,10,90,0.2)] transition-all duration-300 w-full" data-node-id="68:133" data-name="Ingredients card">
+          <div className="content-stretch flex flex-[1_0_0] flex-col gap-[24px] items-start min-w-px overflow-clip relative self-stretch w-full" data-node-id="68:132" data-name="Ingredients and notice">
+            <div className="bg-[var(--white,white)] border border-[var(--line,#E2D9F3)] border-solid content-stretch flex flex-[1_0_0] flex-col gap-6 items-start justify-between min-h-px overflow-clip p-6 sm:p-[32px] relative rounded-[22px] bg-gradient-to-b from-white to-[#FAF8FF] shadow-[0_12px_30px_-8px_rgba(47,10,90,0.12),0_4px_12px_-4px_rgba(109,40,217,0.06)] hover:-translate-y-1 hover:shadow-[0_22px_42px_-10px_rgba(47,10,90,0.2)] transition-all duration-300 w-full" data-node-id="68:133" data-name="Ingredients card">
               <div className="content-stretch flex gap-[14px] items-center overflow-clip relative shrink-0 w-full" data-node-id="68:134" data-name="Card header">
                 <div className="bg-[var(--tint-2,#EDE9FE)] content-stretch flex flex-col items-center justify-center overflow-clip relative rounded-[12px] shrink-0 size-[44px]" data-node-id="68:135" data-name="Icon tile">
                   <div className="relative shrink-0 size-[22px]" data-node-id="68:136" data-name="icon/box">
@@ -214,7 +214,7 @@ export default function XtrakickPage({ onNavigate }: { onNavigate: (page: string
                   </p>
                 </div>
               </div>
-              <div className="[word-break:break-word] content-stretch flex gap-[14px] items-start not-italic overflow-clip relative shrink-0 w-full" data-node-id="70:41" data-name="Quick stats">
+              <div className="[word-break:break-word] grid grid-cols-1 sm:grid-cols-3 gap-[14px] not-italic overflow-clip relative shrink-0 w-full" data-node-id="70:41" data-name="Quick stats">
                 <div className="bg-[var(--tint,#F5F2FA)] content-stretch flex flex-[1_0_0] flex-col gap-[2px] items-start min-w-px overflow-clip px-[20px] py-[18px] relative rounded-[16px]" data-node-id="70:42" data-name="Stat">
                   <p className="font-['Poppins:SemiBold'] leading-[normal] relative shrink-0 text-[26px] text-[color:var(--green,#6D28D9)] tracking-[-0.13px] whitespace-nowrap" data-node-id="70:43">
                     32 mg

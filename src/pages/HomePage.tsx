@@ -177,8 +177,8 @@ export default function HomePage({ onNavigate }: { onNavigate: (page: string) =>
   return (
     <div className="bg-[var(--white,white)] content-stretch flex flex-col items-start relative size-full" data-node-id="60:2" data-name="Home">
       
-      <div ref={heroRef} className="content-stretch flex flex-col h-[900px] items-start pt-[84px] px-[120px] relative shrink-0 w-full overflow-hidden" data-node-id="60:22" data-name="Hero">
-        <div className="absolute h-[900px] left-0 overflow-clip top-0 w-full" data-node-id="60:23" style={{ backgroundImage: "linear-gradient(147.9946167919165deg, rgb(7, 5, 27) 7.0711%, rgb(18, 7, 45) 49.498%, rgb(47, 10, 90) 77.782%)" }} data-name="Hero background">
+      <div ref={heroRef} className="content-stretch flex flex-col min-h-[600px] lg:h-[900px] items-start pt-12 pb-10 lg:pt-[84px] lg:pb-0 px-5 sm:px-8 md:px-12 lg:px-[120px] relative shrink-0 w-full overflow-hidden" data-node-id="60:22" data-name="Hero">
+        <div className="absolute h-full lg:h-[900px] left-0 overflow-clip top-0 w-full" data-node-id="60:23" style={{ backgroundImage: "linear-gradient(147.9946167919165deg, rgb(7, 5, 27) 7.0711%, rgb(18, 7, 45) 49.498%, rgb(47, 10, 90) 77.782%)" }} data-name="Hero background">
           <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:64px_64px] pointer-events-none" />
           <div className="absolute -left-24 top-12 size-[420px] rounded-full bg-purple-600/20 blur-3xl animate-aurora pointer-events-none" />
           <div className="absolute left-[850px] size-[560px] top-[20px]" data-node-id="60:24" data-name="ring">
@@ -217,22 +217,22 @@ export default function HomePage({ onNavigate }: { onNavigate: (page: string) =>
           </div>
         </div>
         <div className="content-stretch flex gap-[48px] items-start overflow-clip relative shrink-0 w-full" data-node-id="60:107" data-name="Hero / Content">
-          <div className="content-stretch flex flex-col gap-[26px] items-start overflow-clip relative shrink-0 w-[620px]" data-node-id="60:108" data-name="Hero / Text">
-            <p className="[word-break:break-word] font-['Poppins:SemiBold'] leading-[1.08] min-w-full not-italic relative shrink-0 text-[64px] text-[color:var(--white,white)] tracking-[-0.96px] w-[min-content]" data-node-id="60:112">
+          <div className="content-stretch flex flex-col gap-[20px] lg:gap-[26px] items-start overflow-clip relative shrink-0 w-full max-w-[620px]" data-node-id="60:108" data-name="Hero / Text">
+            <p className="[word-break:break-word] font-['Poppins:SemiBold'] leading-[1.08] min-w-full not-italic relative shrink-0 text-[36px] sm:text-[48px] lg:text-[64px] text-[color:var(--white,white)] tracking-[-0.96px] w-[min-content]" data-node-id="60:112">
               Mahi Madan India Private Limited
             </p>
-            <p className="[word-break:break-word] font-['Poppins:Medium'] leading-[0] min-w-full not-italic relative shrink-0 text-[22px] text-[color:var(--white,white)] w-[min-content]" data-node-id="60:113">
+            <p className="[word-break:break-word] font-['Poppins:Medium'] leading-[0] min-w-full not-italic relative shrink-0 text-[18px] lg:text-[22px] text-[color:var(--white,white)] w-[min-content]" data-node-id="60:113">
               <span className="leading-[1.4]">{`Importing global brands. `}</span>
               <span className="leading-[1.4] text-[color:var(--green-light,#C084FC)]">Building sustainable businesses.</span>
             </p>
-            <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[1.66] not-italic relative shrink-0 text-[17px] text-[rgba(255,255,255,0.78)] w-[560px]" data-node-id="60:114">
+            <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[1.66] not-italic relative shrink-0 text-[15px] lg:text-[17px] text-[rgba(255,255,255,0.78)] w-full max-w-[560px]" data-node-id="60:114">
               From Ludhiana, Punjab, we bring international consumer products to Indian markets and are developing an integrated e-waste recycling facility.
             </p>
-            <div className="content-stretch flex gap-[12px] items-start overflow-clip pt-[8px] relative shrink-0" data-node-id="60:115" data-name="Hero / Buttons">
-              <Button onClick={() => onNavigate("contact")} className="bg-[var(--green,#6D28D9)] content-stretch flex gap-[10px] items-center justify-center pl-[26px] pr-[22px] py-[15px] relative rounded-[10px] shrink-0" />
-              <Button className="bg-[var(--white,white)] content-stretch flex gap-[10px] items-center justify-center pl-[26px] pr-[22px] py-[15px] relative rounded-[10px] shrink-0" kind="Light" label="Our Businesses" onClick={() => onNavigate("businesses")} />
+            <div className="content-stretch flex flex-wrap gap-[12px] items-start overflow-clip pt-[8px] relative shrink-0" data-node-id="60:115" data-name="Hero / Buttons">
+              <Button onClick={() => onNavigate("contact")} className="bg-[var(--green,#6D28D9)] content-stretch flex gap-[10px] items-center justify-center pl-[22px] pr-[18px] lg:pl-[26px] lg:pr-[22px] py-[13px] lg:py-[15px] relative rounded-[10px] shrink-0" />
+              <Button className="bg-[var(--white,white)] content-stretch flex gap-[10px] items-center justify-center pl-[22px] pr-[18px] lg:pl-[26px] lg:pr-[22px] py-[13px] lg:py-[15px] relative rounded-[10px] shrink-0" kind="Light" label="Our Businesses" onClick={() => onNavigate("businesses")} />
             </div>
-            <div className="content-stretch flex gap-[24px] items-start overflow-clip pt-[10px] relative shrink-0" data-node-id="60:124" data-name="Trust row">
+            <div className="content-stretch flex flex-wrap gap-x-5 gap-y-2.5 lg:gap-[24px] items-start overflow-clip pt-[10px] relative shrink-0" data-node-id="60:124" data-name="Trust row">
               <div className="content-stretch flex gap-[8px] items-center overflow-clip relative shrink-0" data-node-id="60:125" data-name="Frame">
                 <div className="relative shrink-0 size-[18px]" data-node-id="60:126" data-name="icon">
                   <svg className="w-full h-full text-[color:var(--green-light,#C084FC)]" fill="none" stroke="currentColor" strokeWidth="2.2" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
@@ -260,61 +260,63 @@ export default function HomePage({ onNavigate }: { onNavigate: (page: string) =>
             </div>
           </div>
         </div>
-        <HeroGravityCards heroRef={heroRef} onNavigate={onNavigate} />
-        <div className="[word-break:break-word] absolute bg-white/95 backdrop-blur-xl border border-[#E2D9F3] content-stretch flex h-[144px] items-center left-[120px] not-italic overflow-clip rounded-[28px] shadow-[0_24px_60px_-12px_rgba(26,8,54,0.22)] top-[672px] w-[1200px] z-20" data-node-id="60:177" data-name="Stats card">
-          <div className="border-[var(--line,#E2D9F3)] border-r border-solid content-stretch flex flex-[1_0_0] flex-col gap-[4px] h-full items-start justify-center min-w-px overflow-clip pl-[36px] pr-[28px] relative" data-node-id="60:178" data-name="Stat">
-            <p className="font-['Poppins:SemiBold'] leading-[normal] relative shrink-0 text-[40px] text-[color:var(--green,#6D28D9)] tracking-[-0.4px] whitespace-nowrap" data-node-id="60:179">
+        <div className="hidden lg:block">
+          <HeroGravityCards heroRef={heroRef} onNavigate={onNavigate} />
+        </div>
+        <div className="[word-break:break-word] relative lg:absolute bg-white/95 backdrop-blur-xl border border-[#E2D9F3] content-stretch grid grid-cols-2 lg:flex h-auto lg:h-[144px] items-center lg:left-[120px] mt-10 lg:mt-0 not-italic overflow-clip rounded-[20px] lg:rounded-[28px] shadow-[0_24px_60px_-12px_rgba(26,8,54,0.22)] lg:top-[672px] w-full lg:w-[1200px] z-20" data-node-id="60:177" data-name="Stats card">
+          <div className="border-[var(--line,#E2D9F3)] border-r border-b lg:border-b-0 border-solid content-stretch flex flex-[1_0_0] flex-col gap-[4px] h-full items-start justify-center min-w-px overflow-clip p-5 lg:pl-[36px] lg:pr-[28px] relative" data-node-id="60:178" data-name="Stat">
+            <p className="font-['Poppins:SemiBold'] leading-[normal] relative shrink-0 text-[28px] lg:text-[40px] text-[color:var(--green,#6D28D9)] tracking-[-0.4px] whitespace-nowrap" data-node-id="60:179">
               <AnimatedCounter end={2019} formatComma={false} />
             </p>
-            <p className="font-['Inter:Regular'] font-normal leading-[1.4] min-w-full relative shrink-0 text-[14px] text-[color:var(--text,#4A4358)] w-[min-content]" data-node-id="60:180">
+            <p className="font-['Inter:Regular'] font-normal leading-[1.4] min-w-full relative shrink-0 text-[13px] lg:text-[14px] text-[color:var(--text,#4A4358)]" data-node-id="60:180">
               Year of incorporation
             </p>
           </div>
-          <div className="border-[var(--line,#E2D9F3)] border-r border-solid content-stretch flex flex-[1_0_0] flex-col gap-[4px] h-full items-start justify-center min-w-px overflow-clip pl-[36px] pr-[28px] relative" data-node-id="60:181" data-name="Stat">
-            <p className="font-['Poppins:SemiBold'] leading-[normal] relative shrink-0 text-[40px] text-[color:var(--green,#6D28D9)] tracking-[-0.4px] whitespace-nowrap" data-node-id="60:182">
+          <div className="border-[var(--line,#E2D9F3)] lg:border-r border-b lg:border-b-0 border-solid content-stretch flex flex-[1_0_0] flex-col gap-[4px] h-full items-start justify-center min-w-px overflow-clip p-5 lg:pl-[36px] lg:pr-[28px] relative" data-node-id="60:181" data-name="Stat">
+            <p className="font-['Poppins:SemiBold'] leading-[normal] relative shrink-0 text-[28px] lg:text-[40px] text-[color:var(--green,#6D28D9)] tracking-[-0.4px] whitespace-nowrap" data-node-id="60:182">
               <AnimatedCounter end={5000} suffix=" MT" />
             </p>
-            <p className="font-['Inter:Regular'] font-normal leading-[1.4] min-w-full relative shrink-0 text-[14px] text-[color:var(--text,#4A4358)] w-[min-content]" data-node-id="60:183">
+            <p className="font-['Inter:Regular'] font-normal leading-[1.4] min-w-full relative shrink-0 text-[13px] lg:text-[14px] text-[color:var(--text,#4A4358)]" data-node-id="60:183">
               Proposed e-waste capacity per year
             </p>
           </div>
-          <div className="border-[var(--line,#E2D9F3)] border-r border-solid content-stretch flex flex-[1_0_0] flex-col gap-[4px] h-full items-start justify-center min-w-px overflow-clip pl-[36px] pr-[28px] relative" data-node-id="60:184" data-name="Stat">
-            <p className="font-['Poppins:SemiBold'] leading-[normal] relative shrink-0 text-[40px] text-[color:var(--green,#6D28D9)] tracking-[-0.4px] whitespace-nowrap" data-node-id="60:185">
+          <div className="border-[var(--line,#E2D9F3)] border-r border-solid content-stretch flex flex-[1_0_0] flex-col gap-[4px] h-full items-start justify-center min-w-px overflow-clip p-5 lg:pl-[36px] lg:pr-[28px] relative" data-node-id="60:184" data-name="Stat">
+            <p className="font-['Poppins:SemiBold'] leading-[normal] relative shrink-0 text-[28px] lg:text-[40px] text-[color:var(--green,#6D28D9)] tracking-[-0.4px] whitespace-nowrap" data-node-id="60:185">
               <AnimatedCounter end={5} />
             </p>
-            <p className="font-['Inter:Regular'] font-normal leading-[1.4] min-w-full relative shrink-0 text-[14px] text-[color:var(--text,#4A4358)] w-[min-content]" data-node-id="60:186">
+            <p className="font-['Inter:Regular'] font-normal leading-[1.4] min-w-full relative shrink-0 text-[13px] lg:text-[14px] text-[color:var(--text,#4A4358)]" data-node-id="60:186">
               Group businesses
             </p>
           </div>
-          <div className="content-stretch flex flex-[1_0_0] flex-col gap-[4px] h-full items-start justify-center min-w-px overflow-clip pl-[36px] pr-[28px] relative" data-node-id="60:187" data-name="Stat">
-            <p className="font-['Poppins:SemiBold'] leading-[normal] relative shrink-0 text-[40px] text-[color:var(--green,#6D28D9)] tracking-[-0.4px] whitespace-nowrap" data-node-id="60:188">
+          <div className="content-stretch flex flex-[1_0_0] flex-col gap-[4px] h-full items-start justify-center min-w-px overflow-clip p-5 lg:pl-[36px] lg:pr-[28px] relative" data-node-id="60:187" data-name="Stat">
+            <p className="font-['Poppins:SemiBold'] leading-[normal] relative shrink-0 text-[28px] lg:text-[40px] text-[color:var(--green,#6D28D9)] tracking-[-0.4px] whitespace-nowrap" data-node-id="60:188">
               <AnimatedCounter end={2} />
             </p>
-            <p className="font-['Inter:Regular'] font-normal leading-[1.4] min-w-full relative shrink-0 text-[14px] text-[color:var(--text,#4A4358)] w-[min-content]" data-node-id="60:189">
+            <p className="font-['Inter:Regular'] font-normal leading-[1.4] min-w-full relative shrink-0 text-[13px] lg:text-[14px] text-[color:var(--text,#4A4358)]" data-node-id="60:189">
               International partners
             </p>
           </div>
         </div>
       </div>
-      <div className="bg-[var(--tint,white)] content-stretch flex flex-col gap-[40px] items-start overflow-clip px-[120px] py-[104px] relative shrink-0 w-full" data-node-id="73:228" data-name="What We Do (teaser)">
+      <div className="bg-[var(--tint,white)] content-stretch flex flex-col gap-[32px] lg:gap-[40px] items-start overflow-clip px-5 sm:px-8 md:px-12 lg:px-[120px] py-14 lg:py-[104px] relative shrink-0 w-full" data-node-id="73:228" data-name="What We Do (teaser)">
         <div className="content-stretch flex items-end justify-between overflow-clip relative shrink-0 w-full" data-node-id="73:229" data-name="Heading row">
-          <div className="[word-break:break-word] content-stretch flex flex-col gap-[12px] items-start not-italic overflow-clip relative shrink-0" data-node-id="73:230" data-name="Section heading">
-            <p className="font-['Poppins:SemiBold'] leading-[1.12] relative shrink-0 text-[42px] text-[color:var(--navy,#1A0836)] tracking-[-0.336px] whitespace-nowrap" data-node-id="73:231">
+          <div className="[word-break:break-word] content-stretch flex flex-col gap-[12px] items-start not-italic overflow-clip relative shrink-0 w-full" data-node-id="73:230" data-name="Section heading">
+            <p className="font-['Poppins:SemiBold'] leading-[1.12] relative shrink-0 text-[30px] lg:text-[42px] text-[color:var(--navy,#1A0836)] tracking-[-0.336px]" data-node-id="73:231">
               What We Do
             </p>
-            <p className="font-['Inter:Regular'] font-normal leading-[1.6] relative shrink-0 text-[17px] text-[color:var(--text,#4A4358)] w-[620px]" data-node-id="73:232">
+            <p className="font-['Inter:Regular'] font-normal leading-[1.6] relative shrink-0 text-[15px] lg:text-[17px] text-[color:var(--text,#4A4358)] w-full max-w-[620px]" data-node-id="73:232">
               Two businesses, one clear focus: genuine products and responsible growth.
             </p>
           </div>
         </div>
         <Reveal className="w-full" delay={80}>
-          <div className="content-stretch flex gap-[24px] items-start py-2 relative shrink-0 w-full" data-node-id="73:233" data-name="Feature cards">
-            <FeatureCard body="We are the importer of Xtrakick, a 250 ml energy drink from Kings International, Portugal. We are building our dealer and distributor network across India." className="content-stretch flex flex-[1_0_0] flex-col h-[390px] items-start justify-between min-w-px overflow-clip p-[40px] relative rounded-[24px] shadow-[0px_14px_32px_0px_rgba(26,8,54,0.18)]" cta="Explore Xtrakick" onClick={() => onNavigate("xtrakick")} />
-            <FeatureCard body="An integrated e-waste collection, dismantling and recycling facility with a proposed capacity of 5,000 metric tonnes per year." className="content-stretch flex flex-[1_0_0] flex-col h-[390px] items-start justify-between min-w-px overflow-clip p-[40px] relative rounded-[24px] shadow-[0px_14px_32px_0px_rgba(26,8,54,0.18)]" cta="Explore the project" onClick={() => onNavigate("businesses")} tag="Upcoming Project" theme="Green" title="E-Waste Recycling" />
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-[24px] py-2 relative shrink-0 w-full" data-node-id="73:233" data-name="Feature cards">
+            <FeatureCard body="We are the importer of Xtrakick, a 250 ml energy drink from Kings International, Portugal. We are building our dealer and distributor network across India." className="content-stretch flex flex-col min-h-[290px] lg:h-[390px] items-start justify-between overflow-clip p-7 lg:p-[40px] relative rounded-[24px] shadow-[0px_14px_32px_0px_rgba(26,8,54,0.18)]" cta="Explore Xtrakick" onClick={() => onNavigate("xtrakick")} />
+            <FeatureCard body="An integrated e-waste collection, dismantling and recycling facility with a proposed capacity of 5,000 metric tonnes per year." className="content-stretch flex flex-col min-h-[290px] lg:h-[390px] items-start justify-between overflow-clip p-7 lg:p-[40px] relative rounded-[24px] shadow-[0px_14px_32px_0px_rgba(26,8,54,0.18)]" cta="Explore the project" onClick={() => onNavigate("businesses")} tag="Upcoming Project" theme="Green" title="E-Waste Recycling" />
           </div>
         </Reveal>
       </div>
-      <div className="bg-[var(--white,white)] marquee-mask overflow-hidden py-[40px] relative shrink-0 w-full select-none border-y border-[#E2D9F3]/60" data-node-id="60:234" data-name="Brand marquee">
+      <div className="bg-[var(--white,white)] marquee-mask overflow-hidden py-6 lg:py-[40px] relative shrink-0 w-full select-none border-y border-[#E2D9F3]/60" data-node-id="60:234" data-name="Brand marquee">
         <div className="animate-marquee items-center">
           {[0, 1].map((dup) => (
             <div key={dup} className="flex items-center gap-[44px] pr-[44px] shrink-0">
@@ -330,7 +332,7 @@ export default function HomePage({ onNavigate }: { onNavigate: (page: string) =>
                   <button
                     type="button"
                     onClick={item.action}
-                    className={`cursor-pointer font-['Poppins:SemiBold'] leading-[normal] text-[44px] lg:text-[54px] tracking-[-0.54px] whitespace-nowrap transition-all duration-300 hover:text-[#6D28D9] hover:scale-105 ${
+                    className={`cursor-pointer font-['Poppins:SemiBold'] leading-[normal] text-[28px] sm:text-[40px] lg:text-[54px] tracking-[-0.54px] whitespace-nowrap transition-all duration-300 hover:text-[#6D28D9] hover:scale-105 ${
                       item.bold ? 'text-[rgba(26,8,54,0.22)]' : 'text-[rgba(26,8,54,0.12)]'
                     }`}
                   >
@@ -343,13 +345,13 @@ export default function HomePage({ onNavigate }: { onNavigate: (page: string) =>
           ))}
         </div>
       </div>
-      <div className="bg-[var(--white,white)] content-stretch flex flex-col gap-[48px] items-start overflow-clip px-[120px] py-[104px] relative shrink-0 w-full" data-node-id="73:289" data-name="Group Businesses (teaser)">
-        <div className="content-stretch flex items-start justify-between overflow-clip relative shrink-0 w-full" data-node-id="73:290" data-name="Heading row">
-          <div className="[word-break:break-word] content-stretch flex flex-col gap-[12px] items-start not-italic overflow-clip relative shrink-0 w-[640px]" data-node-id="73:291" data-name="Section heading">
-            <p className="font-['Poppins:SemiBold'] leading-[1.12] relative shrink-0 text-[42px] text-[color:var(--navy,#1A0836)] tracking-[-0.336px] w-full" data-node-id="73:292">
+      <div className="bg-[var(--white,white)] content-stretch flex flex-col gap-[32px] lg:gap-[48px] items-start overflow-clip px-5 sm:px-8 md:px-12 lg:px-[120px] py-14 lg:py-[104px] relative shrink-0 w-full" data-node-id="73:289" data-name="Group Businesses (teaser)">
+        <div className="content-stretch flex flex-col sm:flex-row sm:items-start justify-between gap-4 overflow-clip relative shrink-0 w-full" data-node-id="73:290" data-name="Heading row">
+          <div className="[word-break:break-word] content-stretch flex flex-col gap-[12px] items-start not-italic overflow-clip relative shrink-0 w-full max-w-[640px]" data-node-id="73:291" data-name="Section heading">
+            <p className="font-['Poppins:SemiBold'] leading-[1.12] relative shrink-0 text-[30px] lg:text-[42px] text-[color:var(--navy,#1A0836)] tracking-[-0.336px] w-full" data-node-id="73:292">
               Our Group Businesses
             </p>
-            <p className="font-['Inter:Regular'] font-normal leading-[1.6] relative shrink-0 text-[17px] text-[color:var(--text,#4A4358)] w-full" data-node-id="73:293">
+            <p className="font-['Inter:Regular'] font-normal leading-[1.6] relative shrink-0 text-[15px] lg:text-[17px] text-[color:var(--text,#4A4358)] w-full" data-node-id="73:293">
               Beyond import and recycling, the Mahi Madan group is building brands in wellness, spirituality, music and film, fashion and trade.
             </p>
           </div>
@@ -363,19 +365,19 @@ export default function HomePage({ onNavigate }: { onNavigate: (page: string) =>
           </div>
         </div>
         <Reveal className="w-full" delay={80}>
-          <div className="content-stretch flex gap-[18px] items-stretch py-3 relative shrink-0 w-full" data-node-id="73:299" data-name="Brand cards">
-            <BrandMiniCard onClick={() => window.open('https://play.google.com/store/apps/details?id=com.vaanipath.vaanipath', '_blank', 'noopener,noreferrer')} logoSrc="/assets/logos/vaanipath.png" className="flex-1 min-w-0" />
-            <BrandMiniCard onClick={() => window.open('https://ayurvedicmagic.com', '_blank', 'noopener,noreferrer')} logoSrc="/assets/logos/ayurvedic-magic.png" className="flex-1 min-w-0" initial="A" name="Ayurvedic Magic" tagline="Ayurvedic Wellness" />
-            <BrandMiniCard onClick={() => onNavigate("contact")} className="flex-1 min-w-0" initial="IE" name="Import and Export" tagline="Grocery to Europe" />
-            <BrandMiniCard onClick={() => window.open('https://www.youtube.com/results?search_query=Mahi+Records', '_blank', 'noopener,noreferrer')} logoSrc="/assets/logos/mahi-records.png" className="flex-1 min-w-0" initial="M" name="Mahi Records" tagline="Music and Film" />
-            <BrandMiniCard onClick={() => window.open('https://thebebostudio.com', '_blank', 'noopener,noreferrer')} logoSrc="/assets/logos/bebo-studio.png" className="flex-1 min-w-0" initial="B" name="Bebo Studio" tagline="Women's Fashion" />
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 lg:gap-[18px] py-3 relative shrink-0 w-full" data-node-id="73:299" data-name="Brand cards">
+            <BrandMiniCard onClick={() => window.open('https://play.google.com/store/apps/details?id=com.vaanipath.vaanipath', '_blank', 'noopener,noreferrer')} logoSrc="/assets/logos/vaanipath.png" className="min-w-0" />
+            <BrandMiniCard onClick={() => window.open('https://ayurvedicmagic.com', '_blank', 'noopener,noreferrer')} logoSrc="/assets/logos/ayurvedic-magic.png" className="min-w-0" initial="A" name="Ayurvedic Magic" tagline="Ayurvedic Wellness" />
+            <BrandMiniCard onClick={() => onNavigate("contact")} className="min-w-0" initial="IE" name="Import and Export" tagline="Grocery to Europe" />
+            <BrandMiniCard onClick={() => window.open('https://www.youtube.com/results?search_query=Mahi+Records', '_blank', 'noopener,noreferrer')} logoSrc="/assets/logos/mahi-records.png" className="min-w-0" initial="M" name="Mahi Records" tagline="Music and Film" />
+            <BrandMiniCard onClick={() => window.open('https://thebebostudio.com', '_blank', 'noopener,noreferrer')} logoSrc="/assets/logos/bebo-studio.png" className="min-w-0" initial="B" name="Bebo Studio" tagline="Women's Fashion" />
           </div>
         </Reveal>
       </div>
-      <div className="bg-[var(--tint,#F5F2FA)] content-stretch flex flex-col gap-[40px] items-start overflow-clip px-[120px] py-[104px] relative shrink-0 w-full" data-node-id="73:236" data-name="Why Us (teaser)">
-        <div className="content-stretch flex items-end justify-between overflow-clip relative shrink-0 w-full" data-node-id="73:237" data-name="Frame">
+      <div className="bg-[var(--tint,#F5F2FA)] content-stretch flex flex-col gap-[32px] lg:gap-[40px] items-start overflow-clip px-5 sm:px-8 md:px-12 lg:px-[120px] py-14 lg:py-[104px] relative shrink-0 w-full" data-node-id="73:236" data-name="Why Us (teaser)">
+        <div className="content-stretch flex flex-wrap items-end justify-between gap-4 overflow-clip relative shrink-0 w-full" data-node-id="73:237" data-name="Frame">
           <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0" data-node-id="73:238" data-name="Section heading">
-            <p className="[word-break:break-word] font-['Poppins:SemiBold'] leading-[1.12] not-italic relative shrink-0 text-[42px] text-[color:var(--navy,#1A0836)] tracking-[-0.336px] whitespace-nowrap" data-node-id="73:239">
+            <p className="[word-break:break-word] font-['Poppins:SemiBold'] leading-[1.12] not-italic relative shrink-0 text-[30px] lg:text-[42px] text-[color:var(--navy,#1A0836)] tracking-[-0.336px]" data-node-id="73:239">
               Why Work With Us
             </p>
           </div>
@@ -389,8 +391,8 @@ export default function HomePage({ onNavigate }: { onNavigate: (page: string) =>
           </div>
         </div>
         <Reveal className="w-full" delay={80}>
-          <div className="content-stretch flex gap-[20px] h-[540px] items-start py-2 relative shrink-0 w-full" data-node-id="73:244" data-name="Bento">
-          <div className="content-stretch flex flex-col h-full items-start justify-between overflow-clip p-[36px] relative rounded-[26px] shadow-[0_20px_48px_-12px_rgba(18,7,45,0.45)] shrink-0 w-[440px]" data-node-id="73:245" style={{ backgroundImage: "linear-gradient(129.17365797044422deg, rgb(18, 7, 45) 7.0711%, rgb(47, 10, 90) 77.782%)" }} data-name="Why / Registered">
+          <div className="content-stretch flex flex-col lg:flex-row gap-[20px] h-auto lg:h-[540px] items-start py-2 relative shrink-0 w-full" data-node-id="73:244" data-name="Bento">
+          <div className="content-stretch flex flex-col h-auto lg:h-full items-start justify-between gap-8 lg:gap-0 overflow-clip p-7 lg:p-[36px] relative rounded-[26px] shadow-[0_20px_48px_-12px_rgba(18,7,45,0.45)] shrink-0 w-full lg:w-[440px]" data-node-id="73:245" style={{ backgroundImage: "linear-gradient(129.17365797044422deg, rgb(18, 7, 45) 7.0711%, rgb(47, 10, 90) 77.782%)" }} data-name="Why / Registered">
             <div className="absolute left-[36px] size-[300px] top-[36px]" data-node-id="73:246" data-name="ring">
               <div className="w-full h-full rounded-full border border-white/15 pointer-events-none" />
             </div>
@@ -417,7 +419,7 @@ export default function HomePage({ onNavigate }: { onNavigate: (page: string) =>
             </div>
           </div>
           <div className="content-stretch flex flex-[1_0_0] flex-col gap-[20px] h-full items-start min-w-px overflow-clip relative" data-node-id="73:257" data-name="Why / Cards">
-            <div className="content-stretch flex flex-[1_0_0] gap-[20px] items-start min-h-px overflow-clip relative w-full" data-node-id="73:258" data-name="Frame">
+            <div className="content-stretch flex flex-col sm:flex-row flex-[1_0_0] gap-[20px] items-start min-h-px overflow-clip relative w-full" data-node-id="73:258" data-name="Frame">
               <div className="bg-[var(--white,white)] border border-[var(--line,#E2D9F3)] border-solid content-stretch flex flex-[1_0_0] flex-col gap-[14px] h-full items-start min-w-px overflow-clip p-[28px] relative rounded-[22px] bg-gradient-to-b from-white to-[#FAF8FF] shadow-[0_12px_30px_-8px_rgba(47,10,90,0.12),0_4px_12px_-4px_rgba(109,40,217,0.06)] hover:-translate-y-1 hover:shadow-[0_22px_42px_-10px_rgba(47,10,90,0.2)] transition-all duration-300" data-node-id="73:259" data-name="Why / Genuine imported brand">
                 <div className="bg-[var(--tint,#F5F2FA)] content-stretch flex flex-col items-center justify-center overflow-clip relative rounded-[14px] shrink-0 size-[48px]" data-node-id="73:260" data-name="Icon tile">
                   <div className="relative shrink-0 size-[24px]" data-node-id="73:261" data-name="icon">
@@ -445,7 +447,7 @@ export default function HomePage({ onNavigate }: { onNavigate: (page: string) =>
                 </p>
               </div>
             </div>
-            <div className="content-stretch flex flex-[1_0_0] gap-[20px] items-start min-h-px overflow-clip relative w-full" data-node-id="73:273" data-name="Frame">
+            <div className="content-stretch flex flex-col sm:flex-row flex-[1_0_0] gap-[20px] items-start min-h-px overflow-clip relative w-full" data-node-id="73:273" data-name="Frame">
               <div className="bg-[var(--white,white)] border border-[var(--line,#E2D9F3)] border-solid content-stretch flex flex-[1_0_0] flex-col gap-[14px] h-full items-start min-w-px overflow-clip p-[28px] relative rounded-[22px] bg-gradient-to-b from-white to-[#FAF8FF] shadow-[0_12px_30px_-8px_rgba(47,10,90,0.12),0_4px_12px_-4px_rgba(109,40,217,0.06)] hover:-translate-y-1 hover:shadow-[0_22px_42px_-10px_rgba(47,10,90,0.2)] transition-all duration-300" data-node-id="73:274" data-name="Why / Responsible growth">
                 <div className="bg-[var(--tint,#F5F2FA)] content-stretch flex flex-col items-center justify-center overflow-clip relative rounded-[14px] shrink-0 size-[48px]" data-node-id="73:275" data-name="Icon tile">
                   <div className="relative shrink-0 size-[24px]" data-node-id="73:276" data-name="icon">

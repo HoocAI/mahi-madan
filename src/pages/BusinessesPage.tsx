@@ -105,29 +105,29 @@ export default function BusinessesPage({ onNavigate }: { onNavigate: (page: stri
   return (
     <div className="bg-[var(--white,white)] content-stretch flex flex-col items-start relative size-full" data-node-id="73:487" data-name="Businesses">
       
-      <div className="content-stretch flex flex-col gap-[18px] items-start overflow-clip px-[120px] py-[88px] relative shrink-0 w-full" data-node-id="73:438" style={{ backgroundImage: "linear-gradient(162.7185020318134deg, rgb(8, 31, 56) 0%, rgb(18, 7, 45) 71.429%)" }} data-name="Page banner">
+      <div className="content-stretch flex flex-col gap-[14px] lg:gap-[18px] items-start overflow-clip px-5 sm:px-8 md:px-12 lg:px-[120px] py-12 lg:py-[88px] relative shrink-0 w-full" data-node-id="73:438" style={{ backgroundImage: "linear-gradient(162.7185020318134deg, rgb(8, 31, 56) 0%, rgb(18, 7, 45) 71.429%)" }} data-name="Page banner">
         <WorldMapOverlay />
-        <p className="[word-break:break-word] font-['Poppins:SemiBold'] leading-[1.12] not-italic relative shrink-0 text-[56px] text-[color:var(--white,white)] tracking-[-0.56px] w-[760px]" data-node-id="73:444">
+        <p className="[word-break:break-word] font-['Poppins:SemiBold'] leading-[1.12] not-italic relative shrink-0 text-[36px] sm:text-[46px] lg:text-[56px] text-[color:var(--white,white)] tracking-[-0.56px] w-full max-w-[760px]" data-node-id="73:444">
           Our Businesses
         </p>
-        <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[1.6] not-italic relative shrink-0 text-[18px] text-[color:var(--tint-2,#EDE9FE)] w-[680px]" data-node-id="73:445">
+        <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[1.6] not-italic relative shrink-0 text-[16px] lg:text-[18px] text-[color:var(--tint-2,#EDE9FE)] w-full max-w-[680px]" data-node-id="73:445">
           Import and distribution today, e-waste recycling in the works.
         </p>
       </div>
-      <div className="bg-[var(--white,white)] content-stretch flex flex-col gap-[40px] items-start overflow-clip px-[120px] py-[104px] relative shrink-0 w-full" data-node-id="60:190" data-name="What We Do">
+      <div className="bg-[var(--white,white)] content-stretch flex flex-col gap-[32px] lg:gap-[40px] items-start overflow-clip px-5 sm:px-8 md:px-12 lg:px-[120px] py-14 lg:py-[104px] relative shrink-0 w-full" data-node-id="60:190" data-name="What We Do">
         <div className="content-stretch flex items-end justify-between overflow-clip relative shrink-0 w-full" data-node-id="60:191" data-name="Heading row">
-          <div className="[word-break:break-word] content-stretch flex flex-col gap-[12px] items-start not-italic overflow-clip relative shrink-0" data-node-id="60:192" data-name="Section heading">
-            <p className="font-['Poppins:SemiBold'] leading-[1.12] relative shrink-0 text-[42px] text-[color:var(--navy,#1A0836)] tracking-[-0.336px] whitespace-nowrap" data-node-id="60:193">
+          <div className="[word-break:break-word] content-stretch flex flex-col gap-[12px] items-start not-italic overflow-clip relative shrink-0 w-full" data-node-id="60:192" data-name="Section heading">
+            <p className="font-['Poppins:SemiBold'] leading-[1.12] relative shrink-0 text-[30px] lg:text-[42px] text-[color:var(--navy,#1A0836)] tracking-[-0.336px]" data-node-id="60:193">
               What We Do
             </p>
-            <p className="font-['Inter:Regular'] font-normal leading-[1.6] relative shrink-0 text-[17px] text-[color:var(--text,#4A4358)] w-[620px]" data-node-id="60:194">
+            <p className="font-['Inter:Regular'] font-normal leading-[1.6] relative shrink-0 text-[15px] lg:text-[17px] text-[color:var(--text,#4A4358)] w-full max-w-[620px]" data-node-id="60:194">
               Two businesses, one clear focus: genuine products and responsible growth.
             </p>
           </div>
         </div>
-        <div className="content-stretch flex gap-[24px] items-start overflow-clip relative shrink-0 w-full" data-node-id="60:195" data-name="Feature cards">
-          <FeatureCard body="We are the importer of Xtrakick, a 250 ml energy drink from Kings International, Portugal. We are building our dealer and distributor network across India." className="content-stretch flex flex-[1_0_0] flex-col h-[390px] items-start justify-between min-w-px overflow-clip p-[40px] relative rounded-[24px] shadow-[0px_14px_32px_0px_rgba(26,8,54,0.18)]" cta="Explore Xtrakick" onClick={() => onNavigate("xtrakick")} />
-          <FeatureCard body="An integrated e-waste collection, dismantling and recycling facility with a proposed capacity of 5,000 metric tonnes per year." className="content-stretch flex flex-[1_0_0] flex-col h-[390px] items-start justify-between min-w-px overflow-clip p-[40px] relative rounded-[24px] shadow-[0px_14px_32px_0px_rgba(26,8,54,0.18)]" cta="Explore the project" onClick={() => onNavigate("businesses")} tag="Upcoming Project" theme="Green" title="E-Waste Recycling" />
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-[24px] overflow-clip relative shrink-0 w-full" data-node-id="60:195" data-name="Feature cards">
+          <FeatureCard body="We are the importer of Xtrakick, a 250 ml energy drink from Kings International, Portugal. We are building our dealer and distributor network across India." className="content-stretch flex flex-col min-h-[290px] lg:h-[390px] items-start justify-between overflow-clip p-7 lg:p-[40px] relative rounded-[24px] shadow-[0px_14px_32px_0px_rgba(26,8,54,0.18)]" cta="Explore Xtrakick" onClick={() => onNavigate("xtrakick")} />
+          <FeatureCard body="An integrated e-waste collection, dismantling and recycling facility with a proposed capacity of 5,000 metric tonnes per year." className="content-stretch flex flex-col min-h-[290px] lg:h-[390px] items-start justify-between overflow-clip p-7 lg:p-[40px] relative rounded-[24px] shadow-[0px_14px_32px_0px_rgba(26,8,54,0.18)]" cta="Explore the project" onClick={() => onNavigate("businesses")} tag="Upcoming Project" theme="Green" title="E-Waste Recycling" />
         </div>
       </div>
           </div>

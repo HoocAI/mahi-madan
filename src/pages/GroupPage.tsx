@@ -43,22 +43,22 @@ export default function GroupPage({ onNavigate }: { onNavigate: (page: string) =
   return (
     <div className="bg-[var(--white,white)] content-stretch flex flex-col items-start relative size-full" data-node-id="73:625" data-name="Group">
       
-      <div className="content-stretch flex flex-col gap-[18px] items-start overflow-clip px-[120px] py-[88px] relative shrink-0 w-full" data-node-id="73:576" style={{ backgroundImage: "linear-gradient(161.32665168276628deg, rgb(8, 31, 56) 0%, rgb(18, 7, 45) 71.429%)" }} data-name="Page banner">
+      <div className="content-stretch flex flex-col gap-[14px] lg:gap-[18px] items-start overflow-clip px-5 sm:px-8 md:px-12 lg:px-[120px] py-12 lg:py-[88px] relative shrink-0 w-full" data-node-id="73:576" style={{ backgroundImage: "linear-gradient(161.32665168276628deg, rgb(8, 31, 56) 0%, rgb(18, 7, 45) 71.429%)" }} data-name="Page banner">
         <WorldMapOverlay />
-        <p className="[word-break:break-word] font-['Poppins:SemiBold'] leading-[1.12] not-italic relative shrink-0 text-[56px] text-[color:var(--white,white)] tracking-[-0.56px] w-[760px]" data-node-id="73:582">
+        <p className="[word-break:break-word] font-['Poppins:SemiBold'] leading-[1.12] not-italic relative shrink-0 text-[36px] sm:text-[46px] lg:text-[56px] text-[color:var(--white,white)] tracking-[-0.56px] w-full max-w-[760px]" data-node-id="73:582">
           Our Group Businesses
         </p>
-        <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[1.6] not-italic relative shrink-0 text-[18px] text-[color:var(--tint-2,#EDE9FE)] w-[680px]" data-node-id="73:583">
+        <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[1.6] not-italic relative shrink-0 text-[16px] lg:text-[18px] text-[color:var(--tint-2,#EDE9FE)] w-full max-w-[680px]" data-node-id="73:583">
           Beyond import and recycling, the Mahi Madan group is building brands in wellness, spirituality, music and film, fashion and trade.
         </p>
       </div>
-      <div className="bg-[var(--white,white)] content-stretch flex flex-col gap-[48px] items-start overflow-clip px-[120px] py-[104px] relative shrink-0 w-full" data-node-id="70:63" data-name="Group Businesses">
-        <div className="content-stretch flex gap-[24px] items-start py-2 relative shrink-0 w-full" data-node-id="70:67" data-name="Group row 1">
+      <div className="bg-[var(--white,white)] content-stretch flex flex-col gap-[24px] lg:gap-[48px] items-start overflow-clip px-5 sm:px-8 md:px-12 lg:px-[120px] py-14 lg:py-[104px] relative shrink-0 w-full" data-node-id="70:63" data-name="Group Businesses">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-[24px] py-2 relative shrink-0 w-full" data-node-id="70:67" data-name="Group row 1">
           <GravityCard
             maxTilt={7}
             magneticPull={8}
             onClick={() => window.open('https://play.google.com/store/apps/details?id=com.vaanipath.vaanipath', '_blank', 'noopener,noreferrer')}
-            className="group cursor-pointer shrink-0 w-[588px] self-stretch rounded-[22px]"
+            className="group cursor-pointer w-full self-stretch rounded-[22px]"
           >
             <div
               className="bg-[var(--white,white)] border border-[var(--line,#E2D9F3)] group-hover:border-purple-400/70 border-solid content-stretch flex flex-col items-start overflow-clip relative rounded-[22px] h-full bg-gradient-to-b from-white to-[#FAF8FF] shadow-[0_14px_34px_-8px_rgba(47,10,90,0.14),0_4px_12px_-4px_rgba(109,40,217,0.08)] group-hover:shadow-[0_26px_52px_-12px_rgba(47,10,90,0.25)] transition-shadow duration-300 w-full"
@@ -108,7 +108,7 @@ export default function GroupPage({ onNavigate }: { onNavigate: (page: string) =
             maxTilt={7}
             magneticPull={8}
             onClick={() => window.open('https://ayurvedicmagic.com', '_blank', 'noopener,noreferrer')}
-            className="group cursor-pointer shrink-0 w-[588px] self-stretch rounded-[22px]"
+            className="group cursor-pointer w-full self-stretch rounded-[22px]"
           >
             <div
               className="bg-[var(--white,white)] border border-[var(--line,#E2D9F3)] group-hover:border-purple-400/70 border-solid content-stretch flex flex-col items-start overflow-clip relative rounded-[22px] h-full bg-gradient-to-b from-white to-[#FAF8FF] shadow-[0_14px_34px_-8px_rgba(47,10,90,0.14),0_4px_12px_-4px_rgba(109,40,217,0.08)] group-hover:shadow-[0_26px_52px_-12px_rgba(47,10,90,0.25)] transition-shadow duration-300 w-full"
@@ -155,12 +155,12 @@ export default function GroupPage({ onNavigate }: { onNavigate: (page: string) =
             </div>
           </GravityCard>
         </div>
-        <div className="content-stretch flex gap-[24px] items-start py-2 relative shrink-0 w-full" data-node-id="70:102" data-name="Group row 2">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-[24px] py-2 relative shrink-0 w-full" data-node-id="70:102" data-name="Group row 2">
           <GravityCard
             maxTilt={7}
             magneticPull={8}
             onClick={() => onNavigate('contact')}
-            className="group cursor-pointer shrink-0 w-[588px] self-stretch rounded-[22px]"
+            className="group cursor-pointer w-full self-stretch rounded-[22px]"
           >
             <div
               className="bg-[var(--white,white)] border border-[var(--line,#E2D9F3)] group-hover:border-purple-400/70 border-solid content-stretch flex flex-col items-start overflow-clip relative rounded-[22px] h-full bg-gradient-to-b from-white to-[#FAF8FF] shadow-[0_14px_34px_-8px_rgba(47,10,90,0.14),0_4px_12px_-4px_rgba(109,40,217,0.08)] group-hover:shadow-[0_26px_52px_-12px_rgba(47,10,90,0.25)] transition-shadow duration-300 w-full"
@@ -212,7 +212,7 @@ export default function GroupPage({ onNavigate }: { onNavigate: (page: string) =
             maxTilt={7}
             magneticPull={8}
             onClick={() => window.open('https://www.youtube.com/results?search_query=Mahi+Records', '_blank', 'noopener,noreferrer')}
-            className="group cursor-pointer shrink-0 w-[588px] self-stretch rounded-[22px]"
+            className="group cursor-pointer w-full self-stretch rounded-[22px]"
           >
             <div
               className="bg-[var(--white,white)] border border-[var(--line,#E2D9F3)] group-hover:border-purple-400/70 border-solid content-stretch flex flex-col items-start overflow-clip relative rounded-[22px] h-full bg-gradient-to-b from-white to-[#FAF8FF] shadow-[0_14px_34px_-8px_rgba(47,10,90,0.14),0_4px_12px_-4px_rgba(109,40,217,0.08)] group-hover:shadow-[0_26px_52px_-12px_rgba(47,10,90,0.25)] transition-shadow duration-300 w-full"
@@ -259,12 +259,12 @@ export default function GroupPage({ onNavigate }: { onNavigate: (page: string) =
             </div>
           </GravityCard>
         </div>
-        <div className="content-stretch flex gap-[24px] items-start py-2 relative shrink-0 w-full" data-node-id="70:137" data-name="Group row 3">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-[24px] py-2 relative shrink-0 w-full" data-node-id="70:137" data-name="Group row 3">
           <GravityCard
             maxTilt={7}
             magneticPull={8}
             onClick={() => window.open('https://thebebostudio.com', '_blank', 'noopener,noreferrer')}
-            className="group cursor-pointer shrink-0 w-[588px] self-stretch rounded-[22px]"
+            className="group cursor-pointer w-full self-stretch rounded-[22px]"
           >
             <div
               className="bg-[var(--white,white)] border border-[var(--line,#E2D9F3)] group-hover:border-purple-400/70 border-solid content-stretch flex flex-col items-start overflow-clip relative rounded-[22px] h-full bg-gradient-to-b from-white to-[#FAF8FF] shadow-[0_14px_34px_-8px_rgba(47,10,90,0.14),0_4px_12px_-4px_rgba(109,40,217,0.08)] group-hover:shadow-[0_26px_52px_-12px_rgba(47,10,90,0.25)] transition-shadow duration-300 w-full"
@@ -309,7 +309,7 @@ export default function GroupPage({ onNavigate }: { onNavigate: (page: string) =
           <GravityCard
             maxTilt={7}
             magneticPull={8}
-            className="shrink-0 w-[588px] self-stretch rounded-[22px]"
+            className="w-full self-stretch rounded-[22px]"
           >
             <div className="bg-[var(--navy,#1A0836)] content-stretch flex flex-col gap-[18px] items-start justify-center overflow-clip p-[36px] relative rounded-[22px] h-full shadow-[0_20px_48px_-12px_rgba(18,7,45,0.45)] w-full" data-node-id="70:155" data-name="Group CTA card">
               <p className="[word-break:break-word] font-['Poppins:SemiBold'] leading-[1.25] min-w-full not-italic relative shrink-0 text-[26px] text-[color:var(--white,white)] w-[min-content]" data-node-id="70:156">
