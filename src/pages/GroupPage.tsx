@@ -1,3 +1,4 @@
+import { WorldMapOverlay } from "../components/WorldMapOverlay";
 import { GravityCard } from "../components/Motion";
 
 const imgIcon = "/assets/figma/10d11291-0e7d-4fa5-bf6e-1d9e42ef0ef8.svg";
@@ -43,15 +44,7 @@ export default function GroupPage({ onNavigate }: { onNavigate: (page: string) =
     <div className="bg-[var(--white,white)] content-stretch flex flex-col items-start relative size-full" data-node-id="73:625" data-name="Group">
       
       <div className="content-stretch flex flex-col gap-[18px] items-start overflow-clip px-[120px] py-[88px] relative shrink-0 w-full" data-node-id="73:576" style={{ backgroundImage: "linear-gradient(161.32665168276628deg, rgb(8, 31, 56) 0%, rgb(18, 7, 45) 71.429%)" }} data-name="Page banner">
-        <div className="absolute left-[860px] size-[520px] top-[-160px]" data-node-id="73:577" data-name="ring">
-          <div className="w-full h-full rounded-full border border-white/15 pointer-events-none" />
-        </div>
-        <div className="absolute left-[1000px] size-[640px] top-[-60px]" data-node-id="73:578" data-name="ring">
-          <div className="w-full h-full rounded-full border border-white/15 pointer-events-none" />
-        </div>
-        <div className="absolute left-[-120px] size-[320px] top-[120px]" data-node-id="73:579" data-name="ring">
-          <div className="w-full h-full rounded-full border border-white/15 pointer-events-none" />
-        </div>
+        <WorldMapOverlay />
         <p className="[word-break:break-word] font-['Poppins:SemiBold'] leading-[1.12] not-italic relative shrink-0 text-[56px] text-[color:var(--white,white)] tracking-[-0.56px] w-[760px]" data-node-id="73:582">
           Our Group Businesses
         </p>

@@ -164,3 +164,33 @@ h1, h2, h3, h4, h5, h6 {
   mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
   -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
 }
+
+@keyframes map-country-glow {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.animate-map-country-glow {
+  animation: map-country-glow 1.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes ludhiana-pulse {
+  0%, 100% {
+    transform: scale(0.92);
+    opacity: 0.75;
+  }
+  50% {
+    transform: scale(1.35);
+    opacity: 1;
+  }
+}
+
+.animate-ludhiana-pulse {
+  animation: ludhiana-pulse 2.6s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}

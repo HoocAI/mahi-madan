@@ -1,3 +1,4 @@
+import { WorldMapOverlay } from "../components/WorldMapOverlay";
 const imgIcon = "/assets/figma/f4d47b09-f2ea-4b50-9ec9-32e0be05041e.svg";
 const imgIcon1 = "/assets/figma/f010cfda-3a42-4929-bc55-9c0b98733eb8.svg";
 const imgRing = "/assets/figma/a0d7f887-aa49-4c7f-ba67-e82267e45ee8.svg";
@@ -47,15 +48,7 @@ export default function WhyUsPage({ onNavigate }: { onNavigate: (page: string) =
     <div className="bg-[var(--white,white)] content-stretch flex flex-col items-start relative size-full" data-node-id="73:694" data-name="Why Us">
       
       <div className="content-stretch flex flex-col gap-[18px] items-start overflow-clip px-[120px] py-[88px] relative shrink-0 w-full" data-node-id="73:645" style={{ backgroundImage: "linear-gradient(162.7185020318134deg, rgb(8, 31, 56) 0%, rgb(18, 7, 45) 71.429%)" }} data-name="Page banner">
-        <div className="absolute left-[860px] size-[520px] top-[-160px]" data-node-id="73:646" data-name="ring">
-          <div className="w-full h-full rounded-full border border-white/15 pointer-events-none" />
-        </div>
-        <div className="absolute left-[1000px] size-[640px] top-[-60px]" data-node-id="73:647" data-name="ring">
-          <div className="w-full h-full rounded-full border border-white/15 pointer-events-none" />
-        </div>
-        <div className="absolute left-[-120px] size-[320px] top-[120px]" data-node-id="73:648" data-name="ring">
-          <div className="w-full h-full rounded-full border border-white/15 pointer-events-none" />
-        </div>
+        <WorldMapOverlay />
         <p className="[word-break:break-word] font-['Poppins:SemiBold'] leading-[1.12] not-italic relative shrink-0 text-[56px] text-[color:var(--white,white)] tracking-[-0.56px] w-[760px]" data-node-id="73:651">
           Why Work With Us
         </p>
@@ -66,12 +59,6 @@ export default function WhyUsPage({ onNavigate }: { onNavigate: (page: string) =
       <div className="bg-[var(--tint,#F5F2FA)] content-stretch flex flex-col items-start overflow-clip px-[120px] py-[104px] relative shrink-0 w-full" data-node-id="60:311" data-name="Why Us preview">
         <div className="content-stretch flex gap-[20px] h-[540px] items-start overflow-clip relative shrink-0 w-full" data-node-id="60:319" data-name="Bento">
           <div className="content-stretch flex flex-col h-full items-start justify-between overflow-clip p-[36px] relative rounded-[26px] shadow-[0px_10px_30px_0px_rgba(26,8,54,0.1)] shrink-0 w-[440px]" data-node-id="60:320" style={{ backgroundImage: "linear-gradient(129.17365797044422deg, rgb(18, 7, 45) 7.0711%, rgb(47, 10, 90) 77.782%)" }} data-name="Why / Registered">
-            <div className="absolute left-[36px] size-[300px] top-[36px]" data-node-id="60:321" data-name="ring">
-              <div className="w-full h-full rounded-full border border-white/15 pointer-events-none" />
-            </div>
-            <div className="absolute left-[36px] size-[460px] top-[36px]" data-node-id="60:322" data-name="ring">
-              <div className="w-full h-full rounded-full border border-white/15 pointer-events-none" />
-            </div>
             <div className="bg-[rgba(255,255,255,0.14)] content-stretch flex flex-col items-center justify-center overflow-clip relative rounded-[14px] shrink-0 size-[56px]" data-node-id="60:323" data-name="Icon tile">
               <div className="relative shrink-0 size-[24px]" data-node-id="60:324" data-name="icon">
                 <svg className="w-full h-full text-purple-200" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>

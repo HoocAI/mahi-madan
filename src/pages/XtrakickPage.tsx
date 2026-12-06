@@ -1,3 +1,4 @@
+import { WorldMapOverlay } from "../components/WorldMapOverlay";
 const imgIcon = "/assets/figma/79322486-fdf2-47bb-9368-2b9c2747f777.svg";
 const imgIcon1 = "/assets/figma/41865dc6-25c7-45a2-9d67-f606c8a81dc6.svg";
 const imgRing = "/assets/figma/5b26c8ae-42ca-42d5-b8e2-66afb5009999.svg";
@@ -86,15 +87,7 @@ export default function XtrakickPage({ onNavigate }: { onNavigate: (page: string
     <div className="bg-[var(--white,white)] content-stretch flex flex-col items-start relative size-full" data-node-id="73:556" data-name="Xtrakick">
       
       <div className="content-stretch flex flex-col gap-[18px] items-start overflow-clip px-[120px] py-[88px] relative shrink-0 w-full" data-node-id="73:507" style={{ backgroundImage: "linear-gradient(161.32665168276628deg, rgb(8, 31, 56) 0%, rgb(18, 7, 45) 71.429%)" }} data-name="Page banner">
-        <div className="absolute left-[860px] size-[520px] top-[-160px]" data-node-id="73:508" data-name="ring">
-          <div className="w-full h-full rounded-full border border-white/15 pointer-events-none" />
-        </div>
-        <div className="absolute left-[1000px] size-[640px] top-[-60px]" data-node-id="73:509" data-name="ring">
-          <div className="w-full h-full rounded-full border border-white/15 pointer-events-none" />
-        </div>
-        <div className="absolute left-[-120px] size-[320px] top-[120px]" data-node-id="73:510" data-name="ring">
-          <div className="w-full h-full rounded-full border border-white/15 pointer-events-none" />
-        </div>
+        <WorldMapOverlay />
         <p className="[word-break:break-word] font-['Poppins:SemiBold'] leading-[1.12] not-italic relative shrink-0 text-[56px] text-[color:var(--white,white)] tracking-[-0.56px] w-[760px]" data-node-id="73:513">
           Xtrakick Energy Drink
         </p>

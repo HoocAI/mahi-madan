@@ -1,3 +1,4 @@
+import { WorldMapOverlay } from "../components/WorldMapOverlay";
 const imgIcon = "/assets/figma/77bdd5aa-9611-4e48-b418-a540e990a605.svg";
 const imgIcon1 = "/assets/figma/2f36b4b6-68de-4883-baea-74cb168af7a6.svg";
 const imgRing = "/assets/figma/250c29d4-b84f-4fd8-88e0-cab5fcbc0c8e.svg";
@@ -60,15 +61,7 @@ export default function AboutPage({ onNavigate }: { onNavigate: (page: string) =
     <div className="bg-[var(--white,white)] content-stretch flex flex-col items-start relative size-full" data-node-id="73:418" data-name="About">
       
       <div className="content-stretch flex flex-col gap-[18px] items-start overflow-clip px-[120px] py-[88px] relative shrink-0 w-full" data-node-id="73:369" style={{ backgroundImage: "linear-gradient(162.7185020318134deg, rgb(8, 31, 56) 0%, rgb(18, 7, 45) 71.429%)" }} data-name="Page banner">
-        <div className="absolute left-[860px] size-[520px] top-[-160px]" data-node-id="73:370" data-name="ring">
-          <div className="w-full h-full rounded-full border border-white/15 pointer-events-none" />
-        </div>
-        <div className="absolute left-[1000px] size-[640px] top-[-60px]" data-node-id="73:371" data-name="ring">
-          <div className="w-full h-full rounded-full border border-white/15 pointer-events-none" />
-        </div>
-        <div className="absolute left-[-120px] size-[320px] top-[120px]" data-node-id="73:372" data-name="ring">
-          <div className="w-full h-full rounded-full border border-white/15 pointer-events-none" />
-        </div>
+        <WorldMapOverlay />
         <p className="[word-break:break-word] font-['Poppins:SemiBold'] leading-[1.12] not-italic relative shrink-0 text-[56px] text-[color:var(--white,white)] tracking-[-0.56px] w-[760px]" data-node-id="73:375">
           About Us
         </p>

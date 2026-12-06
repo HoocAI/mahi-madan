@@ -1,3 +1,4 @@
+import { WorldMapOverlay } from "../components/WorldMapOverlay";
 import React, { useState } from 'react';
 
 const RECIPIENT_EMAIL = 'info@mahimadan.com';
@@ -86,8 +87,9 @@ export default function ContactPage({ onNavigate }: ContactPageProps) {
   return (
     <div className="bg-[var(--white,white)] flex flex-col items-center w-full">
       {/* Page banner */}
-      <div className="bg-[var(--navy,#1A0836)] flex flex-col justify-center px-6 md:px-12 lg:px-[120px] py-14 lg:h-[280px] w-full text-white">
-        <div className="max-w-[1440px] mx-auto w-full">
+      <div className="relative overflow-hidden bg-gradient-to-br from-[#07051B] via-[#12072D] to-[#2F0A5A] flex flex-col justify-center px-6 md:px-12 lg:px-[120px] py-14 lg:h-[280px] w-full text-white">
+        <WorldMapOverlay />
+        <div className="relative z-10 max-w-[1440px] mx-auto w-full">
           <p className="font-['Inter:Medium'] text-[13px] text-[color:var(--green-light,#C084FC)] tracking-[1.5px] uppercase mb-2">
             DIRECT COMMUNICATION
           </p>
@@ -190,25 +192,9 @@ export default function ContactPage({ onNavigate }: ContactPageProps) {
                 <h3 className="font-['Poppins:SemiBold'] text-[30px] text-[color:var(--navy,#1A0836)] mb-2">
                   Thank you.
                 </h3>
-                <p className="font-['Inter:Regular'] text-[16px] text-[color:var(--text,#4A4358)] max-w-md mb-6">
-                  Gmail compose has been opened with your enquiry addressed to <strong>{RECIPIENT_EMAIL}</strong>. Please click <strong>Send</strong> in Gmail to complete your submission.
+                <p className="font-['Inter:Regular'] text-[16px] text-[color:var(--text,#4A4358)] max-w-sm mb-8">
+                  Our team will contact you within 1 working day.
                 </p>
-                <div className="flex flex-wrap items-center justify-center gap-3 mb-6">
-                  <a
-                    href={buildEnquiryEmailLinks().gmailUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="px-5 py-2.5 rounded-[10px] bg-gradient-to-r from-[#5B21B6] to-[#7C3AED] text-white text-[14px] font-semibold shadow-md hover:opacity-95 transition-opacity"
-                  >
-                    Open Gmail Compose
-                  </a>
-                  <a
-                    href={buildEnquiryEmailLinks().mailtoUrl}
-                    className="px-5 py-2.5 rounded-[10px] border border-[var(--line,#E2D9F3)] text-[14px] font-medium text-[color:var(--navy,#1A0836)] hover:bg-purple-50 transition-colors"
-                  >
-                    Use Default Mail App
-                  </a>
-                </div>
                 <button
                   type="button"
                   onClick={() => {
@@ -225,7 +211,7 @@ export default function ContactPage({ onNavigate }: ContactPageProps) {
                       honeypot: '',
                     });
                   }}
-                  className="text-[13px] font-medium text-[color:var(--muted,#7B728E)] hover:text-[color:var(--navy,#1A0836)] underline underline-offset-4 transition-colors"
+                  className="px-6 py-2.5 rounded-lg border border-[var(--line,#E2D9F3)] text-[14px] font-medium text-[color:var(--navy,#1A0836)] hover:bg-purple-50 transition-colors"
                 >
                   Send another enquiry
                 </button>
