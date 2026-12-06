@@ -128,12 +128,11 @@ function FeatureCard({ className = "", body = "", cta = "Learn more", tag = "Imp
   return (
     <div
       onClick={onClick}
-      className={`group flex-1 min-w-[320px] rounded-[28px] p-8 lg:p-10 flex flex-col justify-between relative overflow-hidden shadow-[0_20px_50px_-12px_rgba(26,8,54,0.35)] hover:-translate-y-1.5 hover:shadow-[0_32px_64px_-12px_rgba(47,10,90,0.45)] text-white cursor-pointer transition-all duration-500 ${
+      className={`group flex-1 min-w-0 sm:min-w-[320px] rounded-[24px] lg:rounded-[28px] p-6 sm:p-8 lg:p-10 flex flex-col justify-between relative overflow-hidden shadow-[0_20px_50px_-12px_rgba(26,8,54,0.35)] hover:-translate-y-1.5 hover:shadow-[0_32px_64px_-12px_rgba(47,10,90,0.45)] text-white cursor-pointer transition-all duration-500 ${
         isGreen
           ? "bg-gradient-to-br from-[#2F0A5A] via-[#4C1D95] to-[#7C3AED]"
           : "bg-gradient-to-br from-[#07051B] via-[#1A0836] to-[#3B0E6E]"
       } ${className}`}
-      style={{ minHeight: "390px" }}
     >
       <div className="absolute -right-20 -top-20 w-72 h-72 rounded-full bg-purple-400/15 blur-3xl pointer-events-none group-hover:bg-purple-400/25 transition-colors duration-500" />
       <div className="flex items-center justify-end w-full mb-6 relative z-10">
@@ -263,7 +262,7 @@ export default function HomePage({ onNavigate }: { onNavigate: (page: string) =>
         <div className="hidden lg:block">
           <HeroGravityCards heroRef={heroRef} onNavigate={onNavigate} />
         </div>
-        <div className="[word-break:break-word] relative lg:absolute bg-white/95 backdrop-blur-xl border border-[#E2D9F3] content-stretch grid grid-cols-2 lg:flex h-auto lg:h-[144px] items-center lg:left-[120px] mt-10 lg:mt-0 not-italic overflow-clip rounded-[20px] lg:rounded-[28px] shadow-[0_24px_60px_-12px_rgba(26,8,54,0.22)] lg:top-[672px] w-full lg:w-[1200px] z-20" data-node-id="60:177" data-name="Stats card">
+        <div className="[word-break:break-word] relative lg:absolute bg-white/95 backdrop-blur-xl border border-[#E2D9F3] content-stretch grid grid-cols-2 lg:flex h-auto lg:h-[144px] items-center lg:left-[120px] lg:right-[120px] mt-10 lg:mt-0 not-italic overflow-clip rounded-[20px] lg:rounded-[28px] shadow-[0_24px_60px_-12px_rgba(26,8,54,0.22)] lg:top-[672px] w-full lg:w-auto lg:max-w-[1200px] z-20" data-node-id="60:177" data-name="Stats card">
           <div className="border-[var(--line,#E2D9F3)] border-r border-b lg:border-b-0 border-solid content-stretch flex flex-[1_0_0] flex-col gap-[4px] h-full items-start justify-center min-w-px overflow-clip p-5 lg:pl-[36px] lg:pr-[28px] relative" data-node-id="60:178" data-name="Stat">
             <p className="font-['Poppins:SemiBold'] leading-[normal] relative shrink-0 text-[28px] lg:text-[40px] text-[color:var(--green,#6D28D9)] tracking-[-0.4px] whitespace-nowrap" data-node-id="60:179">
               <AnimatedCounter end={2019} formatComma={false} />
@@ -412,7 +411,7 @@ export default function HomePage({ onNavigate }: { onNavigate: (page: string) =>
                 Incorporated under the Companies Act.
               </p>
               <div className="bg-[rgba(255,255,255,0.12)] border border-[rgba(255,255,255,0.25)] border-solid content-stretch flex items-start overflow-clip px-[14px] py-[9px] relative rounded-[100px] shrink-0" data-node-id="73:255" data-name="Frame">
-                <p className="[word-break:break-word] font-['Inter:Medium'] font-medium leading-[normal] not-italic relative shrink-0 text-[13px] text-[color:var(--white,white)] whitespace-nowrap" data-node-id="73:256">
+                <p className="[word-break:break-word] font-['Inter:Medium'] font-medium leading-[normal] not-italic relative shrink-0 text-[12px] sm:text-[13px] text-[color:var(--white,white)]" data-node-id="73:256">
                   CIN U92140PB2019PTC049866
                 </p>
               </div>

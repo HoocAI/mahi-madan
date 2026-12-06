@@ -59,7 +59,7 @@ function FeatureCard({ className = "", body = "", cta = "Learn more", tag = "Imp
   return (
     <div
       onClick={onClick}
-      className={`flex-1 min-w-[320px] rounded-[24px] p-8 lg:p-10 flex flex-col justify-between relative overflow-hidden shadow-xl text-white cursor-pointer transition-transform hover:scale-[1.01] ${
+      className={`flex-1 min-w-0 sm:min-w-[320px] rounded-[24px] p-6 sm:p-8 lg:p-10 flex flex-col justify-between relative overflow-hidden shadow-xl text-white cursor-pointer transition-transform hover:scale-[1.01] ${
         isGreen
           ? "bg-gradient-to-br from-[#4C1D95] to-[#7C3AED]"
           : "bg-gradient-to-br from-[#1A0836] to-[#2F0A5A]"
